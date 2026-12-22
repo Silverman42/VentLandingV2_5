@@ -560,7 +560,7 @@ footer.fx{position:relative;overflow:hidden;background:var(--navy);color:#fff;pa
 .fxnote{flex:1;text-align:center;min-width:240px}
 .fxup{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.08);color:#fff;transition:background .2s}
 .fxup:hover{background:rgba(255,255,255,.16)}
-.fxmark{display:block;width:calc(100% + 4vw);margin:0 -2vw -3.2vw;height:auto;color:rgba(0,170,254,.09);position:relative;z-index:1}
+.fxmark{display:block;width:100%;height:max(240px,33.35vw);margin-top:-6vw;object-fit:cover;object-position:50% 50%;position:relative;z-index:1;pointer-events:none;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 30%);mask-image:linear-gradient(to bottom,transparent,#000 30%)}
 @media(max-width:1000px){.fxtop{grid-template-columns:1fr}.fxcols{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:640px){footer.fx{padding-top:64px;border-radius:22px 22px 0 0}.fxcols{grid-template-columns:1fr 1fr}.fxlg{columns:1}.fxnote{text-align:left;order:3;flex-basis:100%}.fxreg{flex-direction:column;align-items:flex-start}}
 .fx details{border-top:0}.fx details:last-child{border-bottom:1px solid rgba(255,255,255,.12)}
@@ -568,7 +568,6 @@ footer.fx{position:relative;overflow:hidden;background:var(--navy);color:#fff;pa
 .fxlegal summary::after{display:none}
 .fxlegal summary i{margin-left:auto}
 .fx details p{padding:0;color:rgba(255,255,255,.62);animation:none}
-.fxmark{margin-bottom:-11vw}
 
 /* sell crypto notification (Pere, 16 Dec) */
 .ntf{position:absolute;z-index:3;left:clamp(24px,7vw,110px);top:40%;width:min(340px,calc(100% - 48px));display:flex;gap:11px;align-items:flex-start;padding:12px 14px 12px 12px;border-radius:20px;background:rgba(236,238,241,.62);-webkit-backdrop-filter:blur(26px) saturate(1.6);backdrop-filter:blur(26px) saturate(1.6);box-shadow:0 24px 60px rgba(0,0,0,.28),inset 0 0 0 1px rgba(255,255,255,.35);color:#111}
@@ -1062,7 +1061,7 @@ span.num,.st strong,#pfn,.pfamt,.no{font-weight:500}
       <a class="fxup" href="#top">Back to top <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 10V2M2.5 5.5L6 2l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
   </div>
-  <svg class="fxmark" viewBox="0 0 1471 350" aria-hidden="true"><use href="#vlogo"/></svg>
+  <img class="fxmark" src="img/footer-mountain.webp" width="2000" height="667" alt="" loading="lazy" decoding="async">
 </footer>
 <script>
 (()=>{const ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),and=/Android/i.test(ua);
