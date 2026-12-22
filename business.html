@@ -665,6 +665,9 @@ span.num,.st strong,#pfn,.pfamt,.no{font-weight:500}
 .bzfm input::placeholder{color:rgba(255,255,255,.6)}
 .bzfm button{height:46px;padding:0 22px;border-radius:999px;background:#fff;color:var(--ink);font-weight:500;font-size:15px;white-space:nowrap;transition:transform .2s}
 .bzfm button:hover{transform:translateY(-1px)}
+.bzfm button{display:inline-flex;align-items:center;justify-content:center;gap:8px;flex:none}
+.bzfm button svg{display:none}
+@media (max-width:410px){.bzfm input{padding:0 12px 0 16px;font-size:14.5px}.bzfm button{width:46px;padding:0}.bzfm button .bzl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.bzfm button svg{display:block}}
 .bzsn{padding:44px 0 0;text-align:center}
 .bzsn .seen{margin-top:0;color:var(--mute)}
 .bzsn .seen b{color:var(--ink);font-size:26px}
@@ -864,13 +867,17 @@ span.num,.st strong,#pfn,.pfamt,.no{font-weight:500}
 }
 @media(max-width:560px){
 .bzh .hc{padding-top:16vh}
-.bzfm{flex-direction:column;border-radius:26px;padding:8px}.bzfm input{height:44px}.bzfm button{width:100%}
+
 .bzk{flex-basis:78%;padding:20px}.bzk .v{font-size:24px}
 .bzt{flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:none}.bzt::-webkit-scrollbar{display:none}.bzt button{flex:none}
 .bzic h3{left:20px;top:18px;font-size:20px}.bzic p{left:20px;right:20px;bottom:18px;font-size:14px}.bzic{aspect-ratio:4/5}
 .bzg>div{padding:84px 22px 22px;min-height:170px}.stars,.ov,.chat{left:22px}.ov i{width:38px;height:38px;font-size:16px}
 }
 @media(prefers-reduced-motion:reduce){.lock{animation:none}.bztr,.bzq .nq{transition:none}}
+.mpanel .pill.k{background:#00aafe;color:#fff}
+.mpanel a.mseg{display:inline-flex!important;align-items:center;gap:10px;height:46px;padding:0 18px 0 22px!important;margin:0 0 26px;border-radius:999px;background:var(--navy,#001328);color:#fff;font-size:15px!important;font-weight:600!important;letter-spacing:0!important;text-decoration:none;transition:gap .2s}
+.mpanel a.mseg:hover{gap:14px}
+.mpanel a.mseg svg{flex:none}
 </style>
 </head>
 <body>
@@ -883,7 +890,7 @@ span.num,.st strong,#pfn,.pfamt,.no{font-weight:500}
   </div>
   <div class="navr"><a class="pill k" href="#get">Get the app</a><button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mpanel"><i></i></button></div>
 </header>
-<div class="mpanel" id="mpanel"><a href="#accept">Accept crypto</a><a href="#why">Why Vent</a><a href="#safety">Safety</a><a href="#faq">FAQ</a><a href="index.html">Vent for individuals</a><a class="pill k" href="#get">Get the app</a></div>
+<div class="mpanel" id="mpanel"><a class="mseg" href="index.html">Vent Personal<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="#accept">Accept crypto</a><a href="#why">Why Vent</a><a href="#safety">Safety</a><a href="#faq">FAQ</a><a class="pill k" href="#get">Get the app</a></div>
 
 <main id="top">
 <section class="hero bzh" aria-label="Vent for Business">
@@ -891,10 +898,9 @@ span.num,.st strong,#pfn,.pfamt,.no{font-weight:500}
   <canvas id="globe" aria-hidden="true"></canvas>
   <svg class="hline" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><path d="M720 0V140M720 760V900" stroke="rgba(255,255,255,.35)"/><path d="M0 610Q400 520 720 560T1440 470" fill="none" stroke="rgba(255,255,255,.18)"/></svg>
   <div class="hc">
-    <span class="bztag"><span class="fl" aria-hidden="true"><i class="fg"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="8" height="24" fill="#008751"/><rect x="8" width="8" height="24" fill="#fff"/><rect x="16" width="8" height="24" fill="#008751"/></svg></i><i class="fg"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="8" fill="#ce1126"/><rect y="8" width="24" height="8" fill="#fcd116"/><rect y="16" width="24" height="8" fill="#006b3f"/><path d="M12 8.6l.8 2.4h2.5l-2 1.5.8 2.4-2.1-1.5-2.1 1.5.8-2.4-2-1.5h2.5z" fill="#000"/></svg></i><i style="background:#26a17b">₮</i></span>Vent for Businesses</span>
     <h1>Accept crypto. Get paid in your local currency.</h1>
     <p class="sub">Let customers pay you in crypto while your business receives local currency directly into its bank account.</p>
-    <form class="bzfm" id="bzfm" action="#get"><input type="email" placeholder="Enter your business email address" aria-label="Business email address" autocomplete="email"><button type="submit">Get started</button></form>
+    <form class="bzfm" id="bzfm" action="#get"><input type="email" placeholder="Enter your business email address" data-short="Business email address" aria-label="Business email address" autocomplete="email"><button type="submit" aria-label="Get started"><span class="bzl">Get started</span><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></form>
   </div>
 </section>
 
@@ -1102,6 +1108,7 @@ if(!R)$$('.bzq').forEach(q=>{let on=false;new IntersectionObserver(e=>{on=e[0].i
  tb.forEach((b,i)=>b.addEventListener('click',()=>rl.scrollTo({left:cs[i].offsetLeft-cs[0].offsetLeft,behavior:R?'auto':'smooth'})));
  let tt;rl.addEventListener('scroll',()=>{clearTimeout(tt);tt=setTimeout(()=>{const x=rl.scrollLeft;let bi=0,bd=1e9;cs.forEach((c,i)=>{const d=Math.abs(c.offsetLeft-cs[0].offsetLeft-x);if(d<bd){bd=d;bi=i}});if(rl.scrollLeft+rl.clientWidth>=rl.scrollWidth-4)bi=cs.length-1;tb.forEach((b,i)=>b.setAttribute('aria-selected',i===bi))},80)},{passive:true})}
 // business: email form goes to the download section
+{const i=$('#bzfm input'),L=i.placeholder,mq=matchMedia('(max-width:600px)'),f=()=>i.placeholder=mq.matches?i.dataset.short:L;f();mq.addEventListener('change',f)}
 $('#bzfm').addEventListener('submit',e=>{e.preventDefault();$('#get').scrollIntoView({behavior:R?'auto':'smooth'})});
 }
 </script>
