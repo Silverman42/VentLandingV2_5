@@ -4,6 +4,8 @@ Pages
   index.html     Home (the Main iteration)
   esim.html      Vent eSIM
   business.html  Vent for Business
+  signup.html    Web sign-up and log in (passwordless, emailed code).
+                 signup.html#login opens the Log in view.
   img/           All photos, flags and images used by the pages
 
 Hosting
@@ -20,5 +22,7 @@ Before going live
      and some footer links still point to "#". Point them at the real pages.
   3. Photos are AI-generated stand-ins. Swap in real photography if you prefer
      (same file names in img/ keep the pages working).
-  4. Phone screens marked "Illustrative" on the eSIM page are mock UI.
+  4. Sign-up is front-end only: the code, ID, selfie and bank checks are
+     simulated. Connect it to Vent's backend before real users sign up.
+  5. Phone screens marked "Illustrative" on the eSIM page are mock UI.
 Fonts load from Google Fonts (Figtree, IBM Plex Sans).
