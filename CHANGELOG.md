@@ -23,6 +23,8 @@ Newest first. For page descriptions and hosting notes, see `README.txt`.
   label, where a stretched UK flag was hiding the text.
 
 ### Added
+- **eSIM page:** a "Sign up on the web" button beside "Download the app", as on
+  the home and business pages.
 - This changelog.
 
 ## 23 December 2026 (merged in pull request 1)
