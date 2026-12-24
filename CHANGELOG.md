@@ -11,8 +11,7 @@ Newest first. For page descriptions and hosting notes, see `README.txt`.
   - The phone is drawn as an iPhone 17 Pro.
   - The space above and below the phone now matches its sides on desktop.
   - New motion: a slowly drifting background, a gently floating phone that
-    tilts with the mouse on desktop, smoother screen changes, and six progress
-    bars. The steps play only while the section is on screen, and stop
+    tilts with the mouse on desktop, and smoother screen changes. The steps play only while the section is on screen, and stop
     advancing once a visitor picks one. Devices set to reduce motion get simple
     fades.
   - Step 1 now says to download the app and sign up or log in. Step 2 is now
