@@ -4,11 +4,23 @@ Newest first. For page descriptions and hosting notes, see `README.txt`.
 
 ## 24 December 2026
 
-### Fixed
-- **eSIM page, "Calls and texts, not just data" card:** the UK flag was
-  stretched over the "United Kingdom" label and hid its text. The flag is
-  removed, and the label now shows the country, "Data + Voice + SMS" and the
-  call button. (`esim.html`)
+### Changed
+- **eSIM page, "Set up your eSIM in six steps":**
+  - The phone now shows real Vent app screens instead of drawn mockups.
+    (`img/app/esim-step1.webp` to `esim-step6.webp`)
+  - The phone is drawn as an iPhone 17 Pro.
+  - The space above and below the phone now matches its sides on desktop.
+  - New motion: a slowly drifting background, a gently floating phone that
+    tilts with the mouse on desktop, smoother screen changes, and six progress
+    bars. The steps play only while the section is on screen, and stop
+    advancing once a visitor picks one. Devices set to reduce motion get simple
+    fades.
+  - Step 1 now says to download the app and sign up or log in. Step 2 is now
+    "Go to Lifestyle: Open the Lifestyle tab, then tap Travel."
+
+### Removed
+- **eSIM page, "Calls and texts, not just data" card:** the "United Kingdom"
+  label, where a stretched UK flag was hiding the text.
 
 ### Added
 - This changelog.
