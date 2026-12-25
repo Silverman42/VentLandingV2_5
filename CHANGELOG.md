@@ -6,10 +6,11 @@ Newest first. For page descriptions and hosting notes, see `README.txt`.
 
 ### Changed
 - **eSIM page, "Travel across multiple countries" card:** new animated artwork.
-  A glass "Europe" plan card stands on a phone, and European flags move one by
-  one into a "One plan" label. Light drifts across the phone screen, and a glint
-  runs along its edge. It is drawn in code, with no new image files. Devices set
-  to reduce motion see a still version.
+  A starry glass "Europe" plan card stands on a phone, in front of a glowing
+  horizon. Line icons of European landmarks move in one by one and disappear
+  into a "One plan" label, which lights up each time. Light drifts across the
+  phone screen, and a glint runs along its metal edge. It is drawn in code, with
+  no new image files. Devices set to reduce motion see a still version.
 
 ## 24 December 2026
 
