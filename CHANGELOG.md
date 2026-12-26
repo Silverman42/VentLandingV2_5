@@ -14,11 +14,9 @@ Newest first. For page descriptions and hosting notes, see `README.txt`.
 
 ### Changed
 - **eSIM page, "Travel across multiple countries" card:** new animated artwork.
-  A starry glass "Vent eSIM" card stands on a phone, in front of a glowing
-  horizon. Icons for the five multi-country plans on the page (Europe, Africa,
-  Asia, Middle East and Caribbean) move in one by one, and the label changes to
-  each plan as its icon goes in. Light drifts across the phone screen, and a
-  glint runs along its metal edge. It is drawn in code, with no new image files.
+  A glass "Vent eSIM" card floats over a phone lying flat, in front of a glowing
+  horizon. Country flags slide one by one behind a "Plans" label. The card is
+  short, with equal padding on every side. New flag files are in `img/flags`.
   Devices set to reduce motion see a still version.
 
 ## 24 December 2026
