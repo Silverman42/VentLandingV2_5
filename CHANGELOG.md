@@ -7,16 +7,19 @@ Newest first. For page descriptions and hosting notes, see `README.txt`.
 ### Changed
 - **eSIM page, "Connect as soon as you land" card:** the EU, US and GB letters on
   the photos are now flags.
+- **eSIM page, "Connected from the moment you land" section:** the background is
+  now white.
 
 ## 25 December 2026
 
 ### Changed
 - **eSIM page, "Travel across multiple countries" card:** new animated artwork.
-  A starry glass "Europe" plan card stands on a phone, in front of a glowing
-  horizon. Line icons of European landmarks move in one by one and disappear
-  into a "One plan" label, which lights up each time. Light drifts across the
-  phone screen, and a glint runs along its metal edge. It is drawn in code, with
-  no new image files. Devices set to reduce motion see a still version.
+  A starry glass "Vent eSIM" card stands on a phone, in front of a glowing
+  horizon. Icons for the five multi-country plans on the page (Europe, Africa,
+  Asia, Middle East and Caribbean) move in one by one, and the label changes to
+  each plan as its icon goes in. Light drifts across the phone screen, and a
+  glint runs along its metal edge. It is drawn in code, with no new image files.
+  Devices set to reduce motion see a still version.
 
 ## 24 December 2026
 
