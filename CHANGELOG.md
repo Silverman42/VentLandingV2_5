@@ -2,6 +2,12 @@
 
 Newest first. For page descriptions and hosting notes, see `README.txt`.
 
+## 26 December 2026
+
+### Changed
+- **eSIM page, "Connect as soon as you land" card:** the EU, US and GB letters on
+  the photos are now flags.
+
 ## 25 December 2026
 
 ### Changed
