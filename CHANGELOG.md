@@ -9,6 +9,10 @@ Newest first. For page descriptions and hosting notes, see `README.txt`.
   the photos are now flags.
 - **eSIM page, "Connected from the moment you land" section:** the background is
   now white.
+- **FAQs on the home, business and eSIM pages:** opening a question now closes the
+  one that was open.
+- **Home page, on phones:** the hero no longer shrinks into the next section as you
+  scroll. Tablets and desktops keep the effect.
 
 ## 25 December 2026
 
