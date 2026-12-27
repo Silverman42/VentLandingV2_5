@@ -2,6 +2,17 @@
 
 Newest first. For page descriptions and hosting notes, see `README.txt`.
 
+## 27 December 2026
+
+### Added
+- **EasyPay page (`easypay.html`):** how selling crypto for cash works, a send
+  simulator, supported coins and currencies, customer reviews and FAQs.
+- **SafeWallet page (`safewallet.html`):** how holding funds as vUSD works, an
+  interactive comparison of crypto price swings with vUSD, ways to move money in
+  and out, customer reviews and FAQs. The price movement is simulated, not real
+  market data.
+- Both pages use the home page's design. No other page links to them yet.
+
 ## 26 December 2026
 
 ### Changed
