@@ -2,6 +2,24 @@
 
 Newest first. For page descriptions and hosting notes, see `README.txt`.
 
+## 28 December 2026
+
+### Added
+- **Links to EasyPay and SafeWallet:** the "Learn more" links on the home page's
+  EasyPay and SafeWallet cards, and the footers on every page, now open the two
+  new pages.
+- **New photos on the EasyPay and SafeWallet cards:** six evening scenes, so the
+  cards no longer repeat the home page's photos. The files are `img/ep-*.jpg`
+  and `img/sw-*.jpg`.
+
+### Changed
+- **EasyPay and SafeWallet hero backgrounds:** dark navy with movement. Coins turn
+  into cash on EasyPay, and a jumpy price line settles into a flat one on
+  SafeWallet. Devices set to reduce motion see a still version.
+- **EasyPay and SafeWallet photo cards:** the photos stay clear while you scroll,
+  with shading only behind the words. The words and the payout alert are placed
+  so they don't cover anyone's face.
+
 ## 27 December 2026
 
 ### Added

@@ -4,8 +4,8 @@ Pages
   index.html     Home (the Main iteration)
   esim.html      Vent eSIM
   business.html  Vent for Business
-  easypay.html   EasyPay, sell crypto for cash (not linked from the other pages yet)
-  safewallet.html  SafeWallet, hold funds as vUSD (not linked from the other pages yet)
+  easypay.html   EasyPay, sell crypto for cash
+  safewallet.html  SafeWallet, hold funds as vUSD
   signup.html    Web sign-up and log in (passwordless, emailed code).
                  signup.html#login opens the Log in view.
   img/           All photos, flags and images used by the pages

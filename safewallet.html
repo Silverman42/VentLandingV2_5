@@ -823,6 +823,33 @@ span.num,.st strong,#pfn,.pfamt,.no{font-weight:500}
 .rvb button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 @media(max-width:980px){.rvl{grid-auto-columns:calc((100% - 10px)/2)}}
 @media(max-width:600px){.rvl{grid-auto-columns:86%}.rvl figure{min-height:240px;padding:24px 22px}.rvl blockquote{font-size:18px}}
+
+/* product hero background */
+.pxh .blur{background:radial-gradient(45% 38% at 50% 8%,rgba(0,170,254,.42),transparent 70%),radial-gradient(40% 40% at 88% 85%,rgba(0,118,179,.4),transparent 70%),radial-gradient(40% 40% at 8% 90%,rgba(60,80,200,.28),transparent 70%),linear-gradient(180deg,#001328,#002446 55%,#001328)}
+.pxh #globe{opacity:.5}
+.pxf{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.pxf i{position:absolute;top:var(--y);width:var(--s,40px);height:var(--s,40px);border-radius:50%;display:grid;place-items:center;font:600 calc(var(--s,40px)*.42) "IBM Plex Sans",sans-serif;color:#fff;font-style:normal;opacity:0;box-shadow:0 12px 30px -10px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.18);will-change:transform,opacity}
+.pxf i img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.pxf .c{left:-70px;animation:pxIn var(--t,10s) linear var(--d,0s) infinite}
+.pxf .f{left:calc(50% + 150px);animation:pxOut var(--t,10s) linear var(--d,0s) infinite}
+@keyframes pxIn{0%{transform:translateX(0);opacity:0}10%{opacity:.8}70%{opacity:.7}100%{transform:translateX(calc(50vw - 150px)) scale(.55);opacity:0}}
+@keyframes pxOut{0%{transform:scale(.55);opacity:0}25%{opacity:.8}85%{opacity:.7}100%{transform:translateX(calc(50vw - 80px)) scale(1);opacity:0}}
+.pxh .hfab{z-index:3}.pxh .hc{z-index:3}
+.pxl{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.pxl .j{fill:none;stroke:rgba(255,255,255,.4);stroke-width:2;vector-effect:non-scaling-stroke}
+.pxl .v{fill:none;stroke:#00aafe;stroke-width:3;stroke-linecap:round;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 8px rgba(0,170,254,.8))}
+@media(max-width:767px){.pxf i{--s:30px}.pxf .c{animation-name:pxInM}.pxf .f{left:calc(50% + 40px);animation-name:pxOutM}}
+@keyframes pxInM{0%{transform:translateX(0);opacity:0}15%{opacity:.6}100%{transform:translateX(calc(50vw - 30px)) scale(.55);opacity:0}}
+@keyframes pxOutM{0%{transform:scale(.55);opacity:0}25%{opacity:.6}100%{transform:translateX(calc(50vw - 20px)) scale(1);opacity:0}}
+@media(prefers-reduced-motion:reduce){.pxf i{animation:none;opacity:0}}
+/* photo cards: keep the photo clear while scrolling, shade only behind the words */
+.pc{box-shadow:none}
+.pc .shade{background:linear-gradient(180deg,rgba(0,8,20,.38),transparent 110px)}
+.pc .bg::after{background:radial-gradient(760px 560px at 100% 100%,rgba(0,8,20,.9),rgba(0,8,20,.72) 45%,transparent)}
+@media(max-width:860px){.pc .bg::after{background:linear-gradient(0deg,rgba(0,8,20,.9),rgba(0,8,20,.72) 300px,transparent 460px)}}
+.stack .b2 img{transform:none}
+/* photos with the person on the right: words and shading go left */
+@media(min-width:861px){.pc.tl .txt{right:auto;left:clamp(24px,4vw,56px);max-width:380px}.pc.b3t .txt,.pc.wd .txt{max-width:330px}.pc.tl .bg::after{background:radial-gradient(760px 560px at 0 100%,rgba(0,8,20,.9),rgba(0,8,20,.72) 45%,transparent)}}
 </style>
 </head>
 <body>
@@ -838,7 +865,8 @@ span.num,.st strong,#pfn,.pfamt,.no{font-weight:500}
 <div class="mpanel" id="mpanel"><a class="mseg" href="business.html">Vent Business<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="#how">How it works</a><a href="#try">Try it</a><a href="#faq">FAQ</a><a href="index.html">Vent home</a><a class="pill k" href="#get">Get the app</a></div>
 
 <main id="top">
-<section class="hero" aria-label="SafeWallet">
+<section class="hero pxh" aria-label="SafeWallet">
+  <svg class="pxl" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><path class="j" id="pxj" d=""/><path class="v" id="pxv" d="M0 630H1440"/></svg>
   <div class="blur" aria-hidden="true"></div>
   <canvas id="globe" aria-hidden="true"></canvas>
   <svg class="hline" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><path d="M720 0V140M720 760V900" stroke="rgba(255,255,255,.35)"/><path d="M0 610Q400 520 720 560T1440 470" fill="none" stroke="rgba(255,255,255,.18)"/></svg>
@@ -850,11 +878,11 @@ span.num,.st strong,#pfn,.pfamt,.no{font-weight:500}
 </section>
 
 <section class="stack" id="why" aria-label="What SafeWallet does">
-  <article class="pc" style="--n:0"><div class="bg b2"><img src="img/card2.jpg" alt="Woman relaxing at home, checking her phone" loading="lazy" decoding="async"></div><div class="shade"></div><span class="c" style="left:24px;bottom:24px"></span><span class="c" style="right:24px;bottom:24px"></span><span class="c" style="right:24px;top:24px"></span><div class="lab">Hold</div>
+  <article class="pc tl" style="--n:0"><div class="bg b2"><img src="img/sw-hold.jpg" alt="Woman on her balcony at dusk with a mug of tea, her phone resting on the table" style="object-position:58% 45%" decoding="async" fetchpriority="low"></div><div class="shade"></div><span class="c" style="left:24px;bottom:24px"></span><span class="c" style="right:24px;bottom:24px"></span><span class="c" style="right:24px;top:24px"></span><div class="lab">Hold</div>
     <div class="txt"><h3>Your stable balance</h3><p>Protect your money from crypto price swings or local currency devaluation. Hold when you want, move when you’re ready.</p><a class="more" href="#how">How it works <i><svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 5h6M5.5 2.5L8 5 5.5 7.5" stroke="#001328" stroke-width="1.6" fill="none"/></svg></i></a></div></article>
-  <article class="pc" style="--n:1"><div class="bg b6"><img src="img/card6.jpg" alt="Woman smiling at her phone as she pays at a roadside food stall at night" loading="lazy" decoding="async"></div><div class="shade"></div><span class="c" style="left:24px;bottom:24px"></span><span class="c" style="right:24px;bottom:24px"></span><span class="c" style="right:24px;top:24px"></span><div class="lab">Withdraw</div>
+  <article class="pc wd" style="--n:1"><div class="bg b6"><img src="img/sw-withdraw.jpg" alt="Man with a greying beard smiling at his phone at a hardware shop counter" style="object-position:54% 35%" decoding="async" fetchpriority="low"></div><div class="shade"></div><span class="c" style="left:24px;bottom:24px"></span><span class="c" style="right:24px;bottom:24px"></span><span class="c" style="right:24px;top:24px"></span><div class="lab">Withdraw</div>
     <div class="txt"><h3>Cash out whenever you’re ready</h3><p>Withdraw to your bank in Naira or Cedis, or convert to supported stablecoins like USDT and USDC.</p><a class="more" href="#faq">Read the FAQ <i><svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 5h6M5.5 2.5L8 5 5.5 7.5" stroke="#001328" stroke-width="1.6" fill="none"/></svg></i></a></div></article>
-  <article class="pc" style="--n:2"><div class="bg b3"><img src="img/card3.jpg" alt="Woman smiling at her phone on a busy evening street" loading="lazy" decoding="async"></div><div class="shade"></div><span class="c" style="left:24px;bottom:24px"></span><span class="c" style="right:24px;bottom:24px"></span><span class="c" style="right:24px;top:24px"></span><div class="lab">Airtime &amp; data</div>
+  <article class="pc tl b3t" style="--n:2"><div class="bg b3"><img src="img/sw-airtime.jpg" alt="Two students laughing at a phone on campus steps in the evening" style="object-position:52% 45%" decoding="async" fetchpriority="low"></div><div class="shade"></div><span class="c" style="left:24px;bottom:24px"></span><span class="c" style="right:24px;bottom:24px"></span><span class="c" style="right:24px;top:24px"></span><div class="lab">Airtime &amp; data</div>
     <div class="txt"><h3>Spend it on everyday things</h3><p>Buy airtime and data for any network directly from your vUSD balance without switching apps.</p><a class="more" href="#get">Get the app <i><svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 5h6M5.5 2.5L8 5 5.5 7.5" stroke="#001328" stroke-width="1.6" fill="none"/></svg></i></a></div></article>
 </section>
 
@@ -931,7 +959,7 @@ span.num,.st strong,#pfn,.pfamt,.no{font-weight:500}
         <p class="fxabout">Sell, store and spend crypto, and stay connected, with Africa’s most trusted crypto platform for Nigeria and Ghana.</p>
         <div class="fxstores"><span class="dlw"><a class="fxst dlb" href="#get" data-ios="#" data-and="#" aria-haspopup="menu" aria-expanded="false"><span class="dli"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9s-2-.9-3.4-.9c-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.5 1.3-.1 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.5.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.6-1-2.6-4.1zM13.9 4.9c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg><i></i><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .4.4.6.8.4L20 13c.4-.2.4-.8 0-1L4.8 2.4c-.4-.2-.8 0-.8.4z"/></svg></span><span><small>iPhone and Android</small>Download the app</span></a><div class="dlm" role="menu" hidden><a role="menuitem" href="#"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9s-2-.9-3.4-.9c-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.5 1.3-.1 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.5.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.6-1-2.6-4.1zM13.9 4.9c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>App Store</a><a role="menuitem" href="#"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .4.4.6.8.4L20 13c.4-.2.4-.8 0-1L4.8 2.4c-.4-.2-.8 0-.8.4z"/></svg>Google Play</a></div></span></div>
       </div>
-      <nav class="fxcols" aria-label="Footer"><div><h4>Products</h4><ul><li><a href="business.html">Vent for Business</a></li><li><a href="index.html#easypay">EasyPay</a></li><li><a href="index.html#choose">SafeWallet</a></li><li><a href="index.html#products">vUSD</a></li><li><a href="index.html#want">Airtime &amp; Data</a></li></ul></div><div><h4>User guides</h4><ul><li><a href="#">Sell Bitcoin (BTC)</a></li><li><a href="#">Sell USDT</a></li><li><a href="#">Sell Binance Coin (BNB)</a></li><li><a href="#">Sell Solana (SOL)</a></li><li><a href="#">Sell USDC</a></li><li><a href="#">Get vUSD</a></li><li><a href="#">Buy Airtime/Data</a></li><li><a href="business.html">Accept crypto from customers</a></li><li><a href="esim.html">Buy an eSIM</a></li></ul></div><div><h4>Resources</h4><ul><li><a href="#">Vent Support</a></li><li><a href="https://blog.vent.africa">Blog</a></li><li><a href="#">vLearn</a></li></ul></div><div><h4>Company</h4><ul><li><a href="#">About Us</a></li><li><a href="#">Careers</a></li><li><a href="#">Contact</a></li></ul></div><div><h4>Legal</h4><ul><li><a href="#">AML, KYC &amp; Compliance</a></li><li><a href="#">Terms and Conditions</a></li><li><a href="#">Privacy Policy</a></li></ul></div></nav>
+      <nav class="fxcols" aria-label="Footer"><div><h4>Products</h4><ul><li><a href="business.html">Vent for Business</a></li><li><a href="easypay.html">EasyPay</a></li><li><a href="safewallet.html">SafeWallet</a></li><li><a href="index.html#products">vUSD</a></li><li><a href="index.html#want">Airtime &amp; Data</a></li></ul></div><div><h4>User guides</h4><ul><li><a href="#">Sell Bitcoin (BTC)</a></li><li><a href="#">Sell USDT</a></li><li><a href="#">Sell Binance Coin (BNB)</a></li><li><a href="#">Sell Solana (SOL)</a></li><li><a href="#">Sell USDC</a></li><li><a href="#">Get vUSD</a></li><li><a href="#">Buy Airtime/Data</a></li><li><a href="business.html">Accept crypto from customers</a></li><li><a href="esim.html">Buy an eSIM</a></li></ul></div><div><h4>Resources</h4><ul><li><a href="#">Vent Support</a></li><li><a href="https://blog.vent.africa">Blog</a></li><li><a href="#">vLearn</a></li></ul></div><div><h4>Company</h4><ul><li><a href="#">About Us</a></li><li><a href="#">Careers</a></li><li><a href="#">Contact</a></li></ul></div><div><h4>Legal</h4><ul><li><a href="#">AML, KYC &amp; Compliance</a></li><li><a href="#">Terms and Conditions</a></li><li><a href="#">Privacy Policy</a></li></ul></div></nav>
     </div>
     <div class="fxreg">
       <div class="fxbadges"><span class="fxb fxl"><img src="img/compliance/fintrac-white.png" alt="FINTRAC" width="91" height="36"><span>Registered MSB, Canada</span></span><span class="fxb fxl"><img class="fxe" src="img/compliance/nfiu-white.png" alt="NFIU, Nigerian Financial Intelligence Unit" width="30" height="36"><span><b>NFIU</b>Registered, Nigeria</span></span><span class="fxb fxl"><img src="img/compliance/ndpc-white.png" alt="NDPC, Nigeria Data Protection Commission" width="108" height="36"><span>Data protection, Nigeria</span></span></div>
@@ -1003,6 +1031,18 @@ if(!R&&'IntersectionObserver' in window){const io=new IntersectionObserver(es=>{
 
 
 }
+
+// SafeWallet hero: a jagged price line calms into the flat vUSD line, always in the gap between the text and the buttons
+{const R=matchMedia('(prefers-reduced-motion: reduce)').matches,j=document.getElementById('pxj'),v=document.getElementById('pxv');if(j){const N=48,seed=[];for(let i=0;i<=N;i++)seed.push(Math.sin(i*1.7)*.6+Math.sin(i*.53+1)*.4+(Math.random()-.5)*.5);
+ const hero=j.closest('.hero'),hc=hero.querySelector('.hc'),fb=hero.querySelector('.hfab');let y0=700,amp=Array(N+1).fill(0);
+ // amp: small swing beside the text and buttons, larger towards the edges
+ const place=()=>{const W=hero.clientWidth,H=hero.clientHeight,a=hc.offsetTop+hc.offsetHeight,b=fb.offsetTop,near=Math.max(6,(b-a)/2-16)/1.6,far=Math.max(near,H*.075),half=Math.min(W,Math.max(hc.offsetWidth,360))/2+20;
+  y0=(a+b)/2*900/H;for(let i=0;i<=N;i++){const k=Math.max(0,Math.min(1,(Math.abs(i/N-.5)*W-half)/90));amp[i]=(near+(far-near)*k)*900/H}
+  v.setAttribute('d','M0 '+y0.toFixed(1)+'H1440')};
+ place();new ResizeObserver(place).observe(hero);document.fonts.ready.then(place);
+ let t0=performance.now();const draw=now=>{const c=((now-t0)/1000)%9;let a=c<1.2?1:c<5.2?1-(c-1.2)/4:c<7.6?0:(c-7.6)/1.4;a=a*a*(3-2*a);const sh=now/900;
+  j.setAttribute('d',seed.map((y,i)=>(i?'L':'M')+(i*1440/N).toFixed(0)+' '+(y0+Math.max(-1.6,Math.min(1.6,y+Math.sin(i*.9+sh)*.35))*amp[i]*a).toFixed(1)).join(''));j.style.opacity=(.15+.4*a).toFixed(2);v.style.opacity=(1-.55*a).toFixed(2);
+  if(!R)requestAnimationFrame(draw)};if(R){t0=performance.now()-6000;draw(performance.now())}else requestAnimationFrame(draw)}}
 </script>
 </body>
 </html>
