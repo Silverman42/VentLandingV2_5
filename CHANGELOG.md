@@ -12,6 +12,10 @@ Newest first. For page descriptions and hosting notes, see `README.txt`.
   to them.
 - **EasyPay switch on the EasyPay page:** the steps now show turning EasyPay on
   for 15 minutes, 30 minutes or 1 hour.
+- **Under construction page (`under-construction.html`):** used for airtime and
+  data, "Get vUSD", "Vent Support" and "vLearn" until those pages are built. The
+  part after `#` in the link names the page in its heading, for example
+  `under-construction.html#vlearn`.
 
 ### Changed
 - **Wording for v2.5:** SafeWallet is the default and holds money as vUSD.
@@ -25,19 +29,22 @@ Newest first. For page descriptions and hosting notes, see `README.txt`.
   so it is easier to read.
 - **New photo** on the EasyPay payouts card (`img/ep-payouts.jpg`).
 - **Links to other sites** open in a new tab.
+- **Footer:** "Accept crypto from customers" now reads "Get paid".
+- **Home page "Pay someone" card:** the link now reads "Sign up on the web" and
+  opens the sign-up page.
 
 ### Removed
 - **"Careers" in the footer:** there is no careers page.
 
 ### Fixed
 - **Links that were broken or went nowhere:** App Store and Google Play, terms,
-  privacy and AML policies, support, about, contact, vLearn, Vent Fam, vUSD and
-  airtime.
+  privacy and AML policies, about, contact and Vent Fam.
 
 ### Still to do
 - "Sell your first crypto" and "Open SafeWallet" on the last sign-up screen need
   the real app addresses.
-- "About Us", "Vent Support" and "Contact" open pages on the current vent.africa.
+- Build the airtime and data, "Get vUSD", "Vent Support" and "vLearn" pages.
+- "About Us" and "Contact" open pages on the current vent.africa.
   Keep or rebuild those pages if this site replaces it.
 - Confirm which networks v2.5 accepts for USDC. The page says to use the network
   shown in the app.
