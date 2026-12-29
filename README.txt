@@ -20,8 +20,8 @@ Hosting
 Before going live
   1. Store links are set (data-ios, data-and and the links in each class="dlm"
      menu). Phones go straight to their store.
-  2. Placeholder links: "Careers" in the footer, and "Sell your first crypto" and
-     "Open SafeWallet" on the last sign-up screen, still point to "#". "About Us",
+  2. Placeholder links: "Sell your first crypto" and "Open SafeWallet" on the
+     last sign-up screen still point to "#". "About Us",
      "Vent Support" and "Contact" open the current vent.africa, so keep or
      rebuild those pages if this site replaces it.
   3. Photos are AI-generated stand-ins. Swap in real photography if you prefer

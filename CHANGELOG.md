@@ -26,13 +26,15 @@ Newest first. For page descriptions and hosting notes, see `README.txt`.
 - **New photo** on the EasyPay payouts card (`img/ep-payouts.jpg`).
 - **Links to other sites** open in a new tab.
 
+### Removed
+- **"Careers" in the footer:** there is no careers page.
+
 ### Fixed
 - **Links that were broken or went nowhere:** App Store and Google Play, terms,
   privacy and AML policies, support, about, contact, vLearn, Vent Fam, vUSD and
   airtime.
 
 ### Still to do
-- "Careers" in the footer has no page yet.
 - "Sell your first crypto" and "Open SafeWallet" on the last sign-up screen need
   the real app addresses.
 - "About Us", "Vent Support" and "Contact" open pages on the current vent.africa.
