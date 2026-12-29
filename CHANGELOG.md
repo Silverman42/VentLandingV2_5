@@ -2,6 +2,71 @@
 
 Newest first. For page descriptions and hosting notes, see `README.txt`.
 
+## 29 December 2026
+
+### Added
+- **Five sell pages:** Bitcoin, USDT, USDC, BNB and Solana (`sell-bitcoin.html`,
+  `sell-usdt.html`, `sell-usdc.html`, `sell-bnb.html`, `sell-solana.html`). Each
+  covers how a sale works, the coin's network, cashing out or keeping the value
+  as vUSD, reviews and FAQs. The footer's "User guides" list on every page links
+  to them.
+- **EasyPay switch on the EasyPay page:** the steps now show turning EasyPay on
+  for 15 minutes, 30 minutes or 1 hour.
+- **Under construction page (`under-construction.html`):** used for airtime and
+  data, "Get vUSD", "Vent Support" and "vLearn" until those pages are built. The
+  part after `#` in the link names the page in its heading, for example
+  `under-construction.html#vlearn`.
+
+### Changed
+- **Wording for v2.5:** SafeWallet is the default and holds money as vUSD.
+  EasyPay is turned on for a set time to be paid to the bank. Updated on the
+  home, EasyPay, SafeWallet, Business and sign-up pages.
+- **Home page:** the heading now says "Loved by 65k+ people across Africa since
+  2021", the title is bigger on phones, and the three texts under "Instant
+  crypto-to-cash", "Your stable balance" and "Simple and fast trades" are even
+  in length.
+- **Darker text on light grey cards** on the home, EasyPay and SafeWallet pages,
+  so it is easier to read.
+- **New photo** on the EasyPay payouts card (`img/ep-payouts.jpg`).
+- **Links to other sites** open in a new tab.
+- **Footer:** "Accept crypto from customers" now reads "Get paid".
+- **Home page "Pay someone" card:** the link now reads "Sign up on the web" and
+  opens the sign-up page.
+
+### Removed
+- **"Careers" in the footer:** there is no careers page.
+
+### Fixed
+- **Links that were broken or went nowhere:** App Store and Google Play, terms,
+  privacy and AML policies, about, contact and Vent Fam.
+
+### Still to do
+- "Sell your first crypto" and "Open SafeWallet" on the last sign-up screen need
+  the real app addresses.
+- Build the airtime and data, "Get vUSD", "Vent Support" and "vLearn" pages.
+- "About Us" and "Contact" open pages on the current vent.africa.
+  Keep or rebuild those pages if this site replaces it.
+- Confirm which networks v2.5 accepts for USDC. The page says to use the network
+  shown in the app.
+
+## 28 December 2026
+
+### Added
+- **Links to EasyPay and SafeWallet:** the "Learn more" links on the home page's
+  EasyPay and SafeWallet cards, and the footers on every page, now open the two
+  new pages.
+- **New photos on the EasyPay and SafeWallet cards:** six evening scenes, so the
+  cards no longer repeat the home page's photos. The files are `img/ep-*.jpg`
+  and `img/sw-*.jpg`.
+
+### Changed
+- **EasyPay and SafeWallet hero backgrounds:** dark navy with movement. Coins turn
+  into cash on EasyPay, and a jumpy price line settles into a flat one on
+  SafeWallet. Devices set to reduce motion see a still version.
+- **EasyPay and SafeWallet photo cards:** the photos stay clear while you scroll,
+  with shading only behind the words. The words and the payout alert are placed
+  so they don't cover anyone's face.
+
 ## 27 December 2026
 
 ### Added
