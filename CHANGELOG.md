@@ -2,6 +2,23 @@
 
 Newest first. For page descriptions and hosting notes, see `README.txt`.
 
+## 31 December 2026
+
+### Changed
+- **The site is now an Astro project.** Visitors see the same pages at the same
+  addresses. The header, mobile menu and footer are now one file each, and the
+  five sell pages share one template. See `README.txt` for how to run it.
+- Netlify now builds the site (`netlify.toml`).
+
+## 30 December 2026
+
+### Changed
+- **Mobile menu, on every page:** "Vent for Businesses" and "Travel eSIM" are now
+  rows with a short description and an arrow. "Get started" and "Get the app" sit
+  at the bottom of the menu.
+- **Home page title:** bigger on phones (52px) and tablets (64px), with tight line
+  spacing. A changing phrase that is too wide for the screen shrinks to fit.
+
 ## 29 December 2026
 
 ### Added

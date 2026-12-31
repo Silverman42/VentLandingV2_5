@@ -1,0 +1,190 @@
+/* Styles for under-construction only */
+@media(max-width:560px){
+.tiles{grid-template-columns:1fr 1fr}
+.fam .g{grid-template-columns:1fr}
+.ftop{grid-template-columns:1fr 1fr}
+.inner{padding:130px 22px 60px;border-radius:30px 30px 0 0}
+.end{min-height:560px}
+.hero h1{font-size:clamp(30px,8.6vw,60px)}
+.rot span{white-space:nowrap}
+}
+.fxscene{display:block;width:100%;height:auto;min-height:190px;object-fit:cover;object-position:50% 40%;margin-top:clamp(8px,2vw,24px);position:relative;z-index:1;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 22%);mask-image:linear-gradient(to bottom,transparent,#000 22%)}
+.fxb.fxl{padding:8px 16px 8px 14px;gap:12px}
+.fxb.fxl img{display:block;height:28px;width:auto;flex:none;opacity:.95}
+.fxb.fxl span{max-width:13ch}
+.fxb.fxl .fxe+span{max-width:none}
+.fxb.fxl img.fxe{height:34px;margin:-3px 0}
+/* ===== Sell and store crypto page (27 Dec) ===== */
+/* hero switch card */
+@keyframes crb{to{width:100%}}
+.cvd{stroke-dasharray:1;stroke-dashoffset:1}
+@keyframes crd{to{stroke-dashoffset:0}}
+/* choose */
+/* sections */
+/* easypay steps */
+/* safewallet */
+@keyframes crsp{to{transform:rotate(360deg)}}
+/* safety */
+/* reviews */
+@media(max-width:980px){
+}
+@media(max-width:600px){
+}
+@media(prefers-reduced-motion:reduce){.crflw .crhub::before{animation:none}.cvd{stroke-dashoffset:0!important;animation:none!important}}
+.kb{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 22px;border-radius:999px;font-size:15px;font-weight:500;white-space:nowrap;transition:transform .2s,box-shadow .2s,background .2s}
+.kb:hover{transform:translateY(-2px)}
+.kb.bl{background:var(--blue);color:#fff;box-shadow:0 12px 30px -12px rgba(0,170,254,.7)}
+.kb.dk{background:var(--ink);color:#fff}
+.kb.ol{box-shadow:inset 0 0 0 1px var(--line);background:#fff;color:var(--ink)}
+.kb.wh{background:#fff;color:var(--ink)}
+.kb.gl{background:rgba(255,255,255,.12);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.3)}
+/* send simulator */
+.kcard{border-radius:30px;background:#fff;box-shadow:0 0 0 1px var(--line);padding:clamp(22px,2.6vw,34px)}
+.kfl{font-size:11px;font-weight:600;letter-spacing:.14em;color:var(--mute);text-transform:uppercase;margin:0 0 10px}
+.kfl+.kchips{margin-bottom:24px}
+.kchips{display:flex;flex-wrap:wrap;gap:8px}
+.kchips button{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px 0 8px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--line);font-size:14px;font-weight:500;transition:background .25s,color .25s,box-shadow .25s}
+.kchips button i{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;color:#fff;font-style:normal;font-family:"IBM Plex Sans",sans-serif;font-size:13px;font-weight:600}
+.kchips button[aria-pressed=true]{background:var(--navy);color:#fff;box-shadow:none}
+.knet{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:16px;background:#f3f6f9;font-size:14px;margin-bottom:24px}
+.knet b{font-weight:600}
+.knet svg{flex:none;color:var(--blued)}
+.kamt{display:flex;align-items:center;gap:10px;padding:6px 6px 6px 20px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--line);background:#fafaf9}
+.kamt span{font-family:"IBM Plex Sans",sans-serif;font-size:22px;color:var(--mute)}
+.kamt input{flex:1;min-width:0;border:0;background:transparent;font:500 24px "IBM Plex Sans",sans-serif;color:var(--ink);outline:none}
+.kamt .kb{height:46px}
+.kamt.bad{box-shadow:inset 0 0 0 1.5px #e0462f}
+.kmin{font-size:12.5px;color:var(--mute);margin-top:12px}
+.kamt.bad+.kmin{color:#c0331d}
+.ktl{background:var(--navy);color:#fff;box-shadow:none;display:flex;flex-direction:column}
+.ktl .kfl{color:rgba(255,255,255,.6)}
+.ktl ol{list-style:none;padding:0;margin:8px 0 0;position:relative;flex:1}
+.ktl ol::before{content:"";position:absolute;left:19px;top:20px;bottom:30px;width:2px;background:rgba(255,255,255,.12)}
+.ktl li{position:relative;display:grid;grid-template-columns:40px 1fr;gap:16px;padding:0 0 26px;opacity:.38;transition:opacity .5s}
+.ktl li.on{opacity:1}
+.ktl li i{width:40px;height:40px;border-radius:50%;background:#0a2038;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2);display:grid;place-items:center;font-style:normal;color:#fff;transition:background .4s,box-shadow .4s}
+.ktl li.on i{background:var(--blue);box-shadow:0 0 0 6px rgba(0,170,254,.2),0 0 26px rgba(0,170,254,.55)}
+.ktl li .kt{font-size:12.5px;color:#7fd3ff;letter-spacing:.04em}
+.ktl li b{display:block;font-weight:500;font-size:18px;margin-top:2px}
+.ktl li span{display:block;font-size:14px;color:rgba(255,255,255,.66);margin-top:2px}
+.krate{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-radius:18px;background:rgba(255,255,255,.07);font-size:14px;color:rgba(255,255,255,.75)}
+.krate b{color:#fff;font-weight:500}
+.ktl .knote{color:rgba(255,255,255,.5);margin-top:14px}
+.knote{margin-top:18px;font-size:12.5px;color:var(--mute)}
+.ktl .knote{color:rgba(255,255,255,.5);margin-top:14px}
+.kt{font-family:"IBM Plex Sans",sans-serif;font-weight:500;font-variant-numeric:tabular-nums}
+@media(max-width:980px){.crsim .g{grid-template-columns:1fr}}
+@media(max-width:600px){.kamt input{font-size:20px}}
+@media(min-width:981px){.crs3{grid-template-columns:1fr 1fr!important}}
+.navl:has(.esb){gap:12px}
+.esb{transition:background .3s,color .3s}
+.nav.ondk .esb{background:#fff;color:var(--ink)}
+.esb{display:inline-flex;align-items:center;height:32px;padding:0 16px;border-radius:999px;background:var(--navy);color:#fff;font-size:14px;font-weight:700;letter-spacing:.01em;box-shadow:0 6px 18px -8px rgba(0,19,40,.5)}
+/* product subpages: shared with the eSIM page */
+.dl{display:flex;gap:10px;align-items:center}
+.hero h1{text-wrap:balance}
+.intg.sub{padding-bottom:110px}
+.safe{padding:120px 0}
+.safe .sec{margin-top:0}
+/* try a send */
+.trys{padding:130px 0 0}
+.trys .rhd{text-align:center;margin-bottom:54px}
+.trys h2{font-size:clamp(34px,4.2vw,58px);max-width:15ch;margin-inline:auto}
+.trys .rhd p{margin-top:20px;color:#333}
+.trys .g{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.trys .kcard{background:#f0f0ee;box-shadow:none;border-radius:18px;min-width:0}
+.trys .kcard.ktl{background:var(--navy)}
+.trys .kfl{font-size:14px;font-weight:500;letter-spacing:0;text-transform:none}
+.trys .kchips button,.trys .knet,.trys .kamt{background:#fff;box-shadow:none}
+.trys .kchips button[aria-pressed=true]{background:var(--ink);color:#fff}
+.trys .kamt.bad{box-shadow:inset 0 0 0 1.5px #e0462f}
+.trys .kb.bl{background:var(--ink);box-shadow:none}
+.trys .ktl li.on i{box-shadow:none}
+@media(max-width:980px){.trys .g{grid-template-columns:1fr}}
+@media(max-width:860px){.trys{padding-top:90px}.intg.sub{padding-bottom:80px}.safe{padding:90px 0}}
+/* photo panels run straight into the black section */
+.stack{padding-bottom:0}
+.stack+.dark{position:relative;z-index:1}
+/* light version of the three-card section */
+.dark.lt{background:var(--bg);color:var(--ink);padding-bottom:0}
+.lt .hd p{color:#333}
+.lt .trio{background:none;padding:0}
+.lt .card{background:#f0f0ee}
+.lt .card p{color:var(--mute)}
+.lt .ui{background:#fff;border-color:var(--line);color:#4a4a4a}
+.lt .ui .h,.lt .ui .h+div:not(.r):not(.amt){color:var(--mute)!important}
+.lt .ui .amt,.lt .ui b{color:var(--ink)}
+.lt .ui .r{border-top-color:#ececea}
+.lt:has(+.safe){padding-bottom:120px}
+@media(max-width:860px){.lt:has(+.safe){padding-bottom:80px}}
+/* light version of the safety section */
+.lt:has(+.lt.safe){padding-bottom:0}
+.lt.safe{padding-bottom:0}
+.lt .sec .l p,.lt .sc p{color:var(--mute)}
+.lt .sc{background:#f0f0ee;border-color:transparent}
+.lt .bdg span{background:#fff;color:var(--mute)}
+.lt .bdg b{color:var(--ink)}
+.intg.sub+.lt.safe{padding-top:20px}
+.rev+.faq{padding-top:20px}
+.intg.sub+.rev{padding-top:20px}
+.intg.sub+.faq{padding-top:20px}
+/* EasyPay reviews: one horizontal row */
+.rvs h2{max-width:18ch;text-wrap:balance}
+.rvl{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 20px)/3);gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:12px}
+.rvl::-webkit-scrollbar{display:none}
+.rvl:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+.rvl figure{margin:0;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:space-between;gap:36px;min-height:260px;padding:28px 26px;border-radius:12px;background:#f0f0ee}
+.rvl blockquote{margin:0;font-size:19px;line-height:1.45;letter-spacing:-.01em}
+.rvl figcaption{color:var(--mute);font-size:15px}
+.rvb{display:flex;justify-content:center;margin-top:20px}
+.rvb>div{display:flex;gap:8px;flex:none}
+.rvb button{width:46px;height:46px;border:0;border-radius:50%;display:grid;place-items:center;background:#f0f0ee;color:var(--ink);cursor:pointer;transition:background .25s,opacity .25s}
+.rvb button:hover{background:#e5e5e2}
+.rvb button:disabled{opacity:.4;cursor:default;background:#f0f0ee}
+.rvb button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+@media(max-width:980px){.rvl{grid-auto-columns:calc((100% - 10px)/2)}}
+@media(max-width:600px){.rvl{grid-auto-columns:86%}.rvl figure{min-height:240px;padding:24px 22px}.rvl blockquote{font-size:18px}}
+/* product hero background */
+.pxh .blur{background:radial-gradient(45% 38% at 50% 8%,rgba(0,170,254,.42),transparent 70%),radial-gradient(40% 40% at 88% 85%,rgba(0,118,179,.4),transparent 70%),radial-gradient(40% 40% at 8% 90%,rgba(60,80,200,.28),transparent 70%),linear-gradient(180deg,#001328,#002446 55%,#001328)}
+.pxh #globe{opacity:.5}
+.pxf{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.pxf i{position:absolute;top:var(--y);width:var(--s,40px);height:var(--s,40px);border-radius:50%;display:grid;place-items:center;font:600 calc(var(--s,40px)*.42) "IBM Plex Sans",sans-serif;color:#fff;font-style:normal;opacity:0;box-shadow:0 12px 30px -10px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.18);will-change:transform,opacity}
+.pxf i img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.pxf .c{left:-70px;animation:pxIn var(--t,10s) linear var(--d,0s) infinite}
+.pxf .f{left:calc(50% + 150px);animation:pxOut var(--t,10s) linear var(--d,0s) infinite}
+@keyframes pxIn{0%{transform:translateX(0);opacity:0}10%{opacity:.8}70%{opacity:.7}100%{transform:translateX(calc(50vw - 150px)) scale(.55);opacity:0}}
+@keyframes pxOut{0%{transform:scale(.55);opacity:0}25%{opacity:.8}85%{opacity:.7}100%{transform:translateX(calc(50vw - 80px)) scale(1);opacity:0}}
+.pxl{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.pxl .j{fill:none;stroke:rgba(255,255,255,.4);stroke-width:2;vector-effect:non-scaling-stroke}
+.pxl .v{fill:none;stroke:#00aafe;stroke-width:3;stroke-linecap:round;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 8px rgba(0,170,254,.8))}
+@media(max-width:767px){.pxf i{--s:30px}.pxf .c{animation-name:pxInM}.pxf .f{left:calc(50% + 40px);animation-name:pxOutM}}
+@keyframes pxInM{0%{transform:translateX(0);opacity:0}15%{opacity:.6}100%{transform:translateX(calc(50vw - 30px)) scale(.55);opacity:0}}
+@keyframes pxOutM{0%{transform:scale(.55);opacity:0}25%{opacity:.6}100%{transform:translateX(calc(50vw - 20px)) scale(1);opacity:0}}
+@media(prefers-reduced-motion:reduce){.pxf i{animation:none;opacity:0}}
+/* photo cards: keep the photo clear while scrolling, shade only behind the words */
+.pc{box-shadow:none}
+.pc .shade{background:linear-gradient(180deg,rgba(0,8,20,.38),transparent 110px)}
+.pc .bg::after{background:radial-gradient(760px 560px at 100% 100%,rgba(0,8,20,.9),rgba(0,8,20,.72) 45%,transparent)}
+@media(max-width:860px){.pc .bg::after{background:linear-gradient(0deg,rgba(0,8,20,.9),rgba(0,8,20,.72) 300px,transparent 460px)}}
+/* payout alert sits beside the phone, clear of the man's face */
+.pc .ntf{left:clamp(24px,4vw,56px);top:30%;width:min(340px,32vw)}
+@media(max-width:860px){.pc .ntf{width:min(340px,calc(100% - 32px));left:16px;top:auto;bottom:calc(clamp(40px,10vh,90px) + 190px)}}
+/* photos with the person on the right: words and shading go left */
+@media(min-width:861px){.pc.wd .txt{max-width:330px}.pc.tl .txt{right:auto;left:clamp(24px,4vw,56px);max-width:380px}.pc.tl .bg::after{background:radial-gradient(760px 560px at 0 100%,rgba(0,8,20,.9),rgba(0,8,20,.72) 45%,transparent)}}
+/* under construction page */
+.uch .hc{position:relative;z-index:2}
+.uch #globe{opacity:1}
+.mw{padding:110px 0 120px}
+.mw h2{text-align:center;font-size:clamp(34px,4.2vw,58px);line-height:1.08;letter-spacing:-.03em;font-weight:400}
+.mwg{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:52px}
+.mwg a{display:flex;flex-direction:column;min-height:230px;padding:26px 24px;border-radius:12px;background:#f0f0ee;color:var(--ink);transition:background .25s}
+.mwg a:hover{background:#e7e7e4}
+.mwg a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.mwg b{font-size:22px;font-weight:500;letter-spacing:-.02em}
+.mwg p{margin:10px 0 28px;font-size:16px;line-height:1.55;color:#333}
+.mwg i{margin-top:auto;width:38px;height:38px;border-radius:50%;background:#fff;display:grid;place-items:center;transition:background .25s}
+.mwg a:hover i{background:var(--blue)}
+@media(max-width:980px){.mwg{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.mw{padding:76px 0 84px}.mwg{grid-template-columns:1fr;margin-top:34px}.mwg a{min-height:0;padding:22px 20px}.mwg p{margin-bottom:20px}}
+/* darker text on the light grey cards */
+.six div,.lt .card,.rvl figure,.trys .kcard,.swk{--mute:#333}

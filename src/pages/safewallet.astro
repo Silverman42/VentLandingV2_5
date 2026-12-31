@@ -1,0 +1,147 @@
+---
+import Page from '../layouts/Page.astro';
+import '../styles/safewallet.css';
+---
+<Page page="safewallet" title="SafeWallet: hold your funds as vUSD | Vent">
+<main id="top">
+<section class="hero pxh" aria-label="SafeWallet">
+  <svg class="pxl" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><path class="j" id="pxj" d=""/><path class="v" id="pxv" d="M0 630H1440"/></svg>
+  <div class="blur" aria-hidden="true"></div>
+  <canvas id="globe" aria-hidden="true"></canvas>
+  <svg class="hline" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><path d="M720 0V140M720 760V900" stroke="rgba(255,255,255,.35)"/><path d="M0 610Q400 520 720 560T1440 470" fill="none" stroke="rgba(255,255,255,.18)"/></svg>
+  <div class="hc">
+    <h1><span class="d">Less swing.</span>More calm.</h1>
+    <p class="hsub">Hold your crypto as vUSD, a stable digital balance backed 1:1 with reserves. Cash out to your bank when you choose.</p>
+  </div>
+  <div class="hfab"><a class="fab fab-p" href="signup.html">Get started<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="fab fab-g" href="#how">How it works</a></div>
+</section>
+
+<section class="stack" id="why" aria-label="What SafeWallet does">
+  <article class="pc tl" style="--n:0"><div class="bg b2"><img src="/img/sw-hold.jpg" alt="Woman on her balcony at dusk with a mug of tea, her phone resting on the table" style="object-position:58% 45%" decoding="async" fetchpriority="low"></div><div class="shade"></div><span class="c" style="left:24px;bottom:24px"></span><span class="c" style="right:24px;bottom:24px"></span><span class="c" style="right:24px;top:24px"></span><div class="lab">Hold</div>
+    <div class="txt"><h3>Your stable balance</h3><p>Protect your money from crypto price swings or local currency devaluation. Hold when you want, move when you’re ready.</p><a class="more" href="#how">How it works <i><svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 5h6M5.5 2.5L8 5 5.5 7.5" stroke="#001328" stroke-width="1.6" fill="none"/></svg></i></a></div></article>
+  <article class="pc wd" style="--n:1"><div class="bg b6"><img src="/img/sw-withdraw.jpg" alt="Man with a greying beard smiling at his phone at a hardware shop counter" style="object-position:54% 35%" decoding="async" fetchpriority="low"></div><div class="shade"></div><span class="c" style="left:24px;bottom:24px"></span><span class="c" style="right:24px;bottom:24px"></span><span class="c" style="right:24px;top:24px"></span><div class="lab">Withdraw</div>
+    <div class="txt"><h3>Cash out whenever you’re ready</h3><p>Withdraw to your bank in Naira or Cedis, or convert to supported stablecoins like USDT and USDC.</p><a class="more" href="#faq">Read the FAQ <i><svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 5h6M5.5 2.5L8 5 5.5 7.5" stroke="#001328" stroke-width="1.6" fill="none"/></svg></i></a></div></article>
+  <article class="pc tl b3t" style="--n:2"><div class="bg b3"><img src="/img/sw-airtime.jpg" alt="Two students laughing at a phone on campus steps in the evening" style="object-position:52% 45%" decoding="async" fetchpriority="low"></div><div class="shade"></div><span class="c" style="left:24px;bottom:24px"></span><span class="c" style="right:24px;bottom:24px"></span><span class="c" style="right:24px;top:24px"></span><div class="lab">Airtime &amp; data</div>
+    <div class="txt"><h3>Spend it on everyday things</h3><p>Buy airtime and data for any network directly from your vUSD balance without switching apps.</p><a class="more" href="#get">Get the app <i><svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 5h6M5.5 2.5L8 5 5.5 7.5" stroke="#001328" stroke-width="1.6" fill="none"/></svg></i></a></div></article>
+</section>
+
+<section class="dark lt" id="how" aria-label="How SafeWallet works">
+  <div class="wrap">
+    <div class="hd rv"><h2>Hold your funds <span style="white-space:nowrap">as vUSD</span></h2><p>Top up, hold for as long as you like, then withdraw or spend it.</p></div>
+    <div class="trio">
+      <div class="card rv"><div class="mock"><div class="ui"><div class="h"><span>Wallet settings</span></div><div class="r" style="border:0"><span>Top up with crypto or cash</span><button class="tg" role="switch" aria-checked="true" aria-label="Top up with crypto or cash"></button></div><div class="r"><span>Withdraw to bank</span><button class="tg" role="switch" aria-checked="true" aria-label="Withdraw to bank"></button></div></div></div><h3>Top up</h3><p>Add crypto, Naira or Cedis. It is converted into vUSD when it arrives.</p></div>
+      <div class="card rv"><div class="mock"><div class="ui"><div class="h"><span>SafeWallet balance</span></div><div class="amt"><span class="num">1,250.00</span> vUSD</div><div class="r"><span>Reserves</span><b>Backed <span class="num">1:1</span></b></div><div class="r"><span>Lock-in</span><span>None</span></div></div></div><h3>Hold</h3><p>Crypto dips or local currency devaluation don’t change your vUSD balance.</p></div>
+      <div class="card rv"><div class="mock"><div class="ui"><div class="h"><span>Withdraw</span></div><div class="r" style="border:0"><span class="dl"><i class="dot"></i>Bank account</span><span>NGN · GHS</span></div><div class="r"><span class="dl"><i class="dot"></i>Stablecoin</span><span>USDT · USDC</span></div><div class="r"><span class="dl"><i class="dot"></i>Airtime or data</span><span>Any network</span></div></div></div><h3>Withdraw or spend</h3><p>Move it to your bank, convert it, or buy airtime and data.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="swg" id="try" aria-label="See how vUSD compares with crypto">
+  <div class="wrap">
+    <div class="rhd rv"><h2>Let prices swing.</h2><p>See how $1,000 could move when it’s kept as crypto, next to the same amount held as vUSD.</p></div>
+    <div class="swc rv"><label for="swr">Price swings</label><input type="range" id="swr" min="0" max="3" step="1" value="1" aria-valuetext="Choppy"><div class="swv" id="swv"><button type="button" data-v="0" aria-pressed="false">Calm</button><button type="button" data-v="1" aria-pressed="true">Choppy</button><button type="button" data-v="2" aria-pressed="false">Rough</button><button type="button" data-v="3" aria-pressed="false">Wild</button></div></div>
+    <div class="g">
+      <div class="swk out rv"><span>Kept as crypto</span><h3>Moves with the market.</h3><svg viewBox="0 0 300 100" preserveAspectRatio="none" aria-hidden="true"><path id="swp" d="M0 50H300"/></svg><strong class="num" id="swa">$1,000</strong><small id="swd">Started at $1,000</small></div>
+      <div class="swk in rv"><span>Held as vUSD</span><h3>Designed to stay steady.</h3><svg viewBox="0 0 300 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50H300"/></svg><strong class="num">1,000.00 <i>vUSD</i></strong><small>Started at $1,000</small></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="intg sub" aria-label="Move in and out of vUSD">
+  <div class="wrap"><h2 class="rv">In and out, your way</h2><p class="rv">Top up with five coins or two currencies, and keep a stable balance in between.</p></div>
+  <div class="mq rv" aria-hidden="true"><div class="tr"><span><i style="background:#f7931a">₿</i>Bitcoin (BTC)</span><span><i style="background:#26a17b">₮</i>Tether (USDT)</span><span><i style="background:#2775ca">$</i>USD Coin (USDC)</span><span><i style="background:#f0b90b">B</i>BNB</span><span><i style="background:linear-gradient(135deg,#9945ff,#14f195)">S</i>Solana (SOL)</span><span><i style="background:#008751">₦</i>Naira (NGN)</span><span><i style="background:#ce1126">₵</i>Cedis (GHS)</span><span><i style="background:#001328">v</i>vUSD</span><span><i style="background:#f7931a">₿</i>Bitcoin (BTC)</span><span><i style="background:#26a17b">₮</i>Tether (USDT)</span><span><i style="background:#2775ca">$</i>USD Coin (USDC)</span><span><i style="background:#f0b90b">B</i>BNB</span><span><i style="background:linear-gradient(135deg,#9945ff,#14f195)">S</i>Solana (SOL)</span><span><i style="background:#008751">₦</i>Naira (NGN)</span><span><i style="background:#ce1126">₵</i>Cedis (GHS)</span><span><i style="background:#001328">v</i>vUSD</span></div></div>
+  <div class="wrap"><div class="six">
+    <div class="rv"><span class="no"><span class="num">01</span></span><h3>Top up with crypto</h3><p>Send Bitcoin, USDT, USDC, BNB or Solana from any wallet.</p></div>
+    <div class="rv"><span class="no"><span class="num">02</span></span><h3>Top up with cash</h3><p>Add Naira or Cedis and hold it as vUSD.</p></div>
+    <div class="rv"><span class="no"><span class="num">03</span></span><h3>Switch when you like</h3><p>Your money stays in SafeWallet by default. Turn on EasyPay for 15 minutes, 30 minutes or 1 hour when you want instant payouts.</p></div>
+  </div></div>
+</section>
+
+<section class="rev rvs" id="reviews" aria-label="Reviews">
+  <div class="wrap">
+    <div class="rhd rv"><h2>Thousands of customers can’t be wrong</h2><p>Hear some of them yourself.</p></div>
+    <div class="rvl rv" id="rvl" tabindex="0" role="group" aria-label="Customer reviews">
+      <figure><blockquote>Vent is the fastest ever Bitcoin to cash app I have ever used.</blockquote><figcaption>Chimalioke Henry</figcaption></figure>
+      <figure><blockquote>Very fast with payment. I had to come here and drop this, as I was wowed.</blockquote><figcaption>Oguntola Mariam</figcaption></figure>
+      <figure><blockquote>This app is easy to use, very effective and efficient. I totally enjoy using it, and I’ll keep coming back. Big ups, Vent.</blockquote><figcaption>O. Niyi</figcaption></figure>
+      <figure><blockquote>My experience with them was wonderful. I received my payment seamlessly and instantly. Their service is fast, and customer engagement is smooth.</blockquote><figcaption>Donald Blessing</figcaption></figure>
+      <figure><blockquote>The user experience is hassle-free. Smooth transaction process and quick payment. Download this app. It’s totally worth it!</blockquote><figcaption>Obinna Judith</figcaption></figure>
+      <figure><blockquote>Vent’s services are top-notch!! I highly recommend them 💯</blockquote><figcaption>Reuben Iwegbue</figcaption></figure>
+    </div>
+    <div class="rvb rv">
+      <div><button type="button" data-go="-1" aria-label="Previous reviews" disabled><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button><button type="button" data-go="1" aria-label="More reviews"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="faq" id="faq" aria-label="Questions">
+  <div class="wrap"><h2 class="rv">Still have questions?</h2><div class="rv"><details><summary>What is SafeWallet and vUSD?</summary><p>SafeWallet lets you store funds safely. When you deposit your crypto or fiat, it is converted into vUSD, a stable digital balance designed to reduce exposure to crypto price fluctuations or currency devaluation. You can hold your funds, spend it, or withdraw anytime.</p></details><details><summary>What can I do with my vUSD balance?</summary><p>You can hold it, cash out to your bank account, withdraw as USDT or USDC, and buy airtime or data directly from the Vent app.</p></details><details><summary>What cryptocurrencies does Vent support?</summary><p>Vent currently supports Bitcoin (BTC), USDT, USDC, Binance Coin (BNB) and Solana (SOL).</p></details><details><summary>What local currencies are supported on Vent?</summary><p>Vent supports crypto cash outs to Nigerian Naira (NGN) and Ghanaian Cedis (GHS). You can also top up your vUSD balance with Naira or Cedis.</p></details><details><summary>Is Vent safe to use?</summary><p>Yes. Vent is built with security, compliance and transparency at its core. We follow strict KYC, AML and data protection standards, while user balances are backed 1:1 with reserves. We also implement multiple security measures to help keep accounts and transactions safe.</p></details></div></div>
+</section>
+
+<div class="endw" id="get">
+  <div class="prz" aria-hidden="true"><svg viewBox="0 0 1200 360" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="pzg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".5" stop-color="#b9a8ff" stop-opacity=".6"/><stop offset="1" stop-color="#00aafe" stop-opacity=".5"/></linearGradient></defs><path d="M560 -40l160 110-160 110-160-110z" fill="url(#pzg)" opacity=".75"/><path d="M560 180v-110l160 0z" fill="#fff" opacity=".35"/></svg></div>
+  <section class="endx" aria-label="Get the app">
+    <h2 class="rv">Hold when you want.<br>Move when you’re ready.</h2>
+    <p class="rv">Download Vent and top up with crypto, Naira or Cedis. Your balance is held as vUSD until you’re ready to use it.</p>
+    <div class="stores rv"><span class="dlw"><a class="pill k dlb" href="#get" data-ios="https://apps.apple.com/ng/app/vent-crypto-to-cash-wallet/id1607187419" data-and="https://play.google.com/store/apps/details?id=com.vent.app" aria-haspopup="menu" aria-expanded="false"><span class="dli"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9s-2-.9-3.4-.9c-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.5 1.3-.1 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.5.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.6-1-2.6-4.1zM13.9 4.9c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg><i></i><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .4.4.6.8.4L20 13c.4-.2.4-.8 0-1L4.8 2.4c-.4-.2-.8 0-.8.4z"/></svg></span>Download the app</a><div class="dlm" role="menu" hidden><a role="menuitem" href="https://apps.apple.com/ng/app/vent-crypto-to-cash-wallet/id1607187419" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9s-2-.9-3.4-.9c-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.5 1.3-.1 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.5.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.6-1-2.6-4.1zM13.9 4.9c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>App Store</a><a role="menuitem" href="https://play.google.com/store/apps/details?id=com.vent.app" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .4.4.6.8.4L20 13c.4-.2.4-.8 0-1L4.8 2.4c-.4-.2-.8 0-.8.4z"/></svg>Google Play</a></div></span><a class="pill w" href="signup.html">Sign up on the web</a></div>
+  </section>
+</div>
+</main>
+</Page>
+
+<script>
+{
+const R=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+$$('.faq details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)$$('details',d.closest('.faq')).forEach(o=>{if(o!==d&&o.open)o.open=false})}));
+// dotted globe
+const cv=$('#globe'),cx=cv.getContext('2d');let W=0,rotA=0;
+const pts=[];for(let i=0;i<1400;i++){const y=1-2*(i+.5)/1400,r=Math.sqrt(1-y*y),t=i*2.39996;pts.push([Math.cos(t)*r,y,Math.sin(t)*r])}
+const size=()=>{const d=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;cv.width=W*d;cv.height=W*d;cx.setTransform(d,0,0,d,0,0)};size();addEventListener('resize',size);
+const draw=()=>{cx.clearRect(0,0,W,W);const c=W/2,R0=W*.36,ca=Math.cos(rotA),sa=Math.sin(rotA),tl=.35,ct=Math.cos(tl),st=Math.sin(tl);
+ for(const[x,y,z]of pts){const X=x*ca+z*sa,Z=-x*sa+z*ca,Y=y*ct-Z*st,Z2=y*st+Z*ct;if(Z2<-.15)continue;const a=Math.max(0,Z2)*.75+.08;cx.fillStyle=`rgba(255,255,255,${a})`;cx.fillRect(c+X*R0,c+Y*R0,1.6,1.6)}};
+const loop=()=>{rotA+=.0018;draw();if(!R)requestAnimationFrame(loop)};loop();
+const navE=$('.nav');function bgDark(){let dk=false;const y=navE.getBoundingClientRect().top+navE.offsetHeight/2;for(const el of document.elementsFromPoint(innerWidth/2,Math.max(1,y))){if(navE.contains(el))continue;const c=getComputedStyle(el).backgroundColor.match(/[0-9.]+/g);if(c&&(c[3]===undefined||+c[3]>.5)){dk=(.299*c[0]+.587*c[1]+.114*c[2])<110;break}}navE.classList.toggle('ondk',dk)}
+addEventListener('scroll',bgDark,{passive:true});addEventListener('resize',bgDark);bgDark();
+// segment
+// toggles
+$$('.tg').forEach(t=>t.addEventListener('click',()=>t.setAttribute('aria-checked',t.getAttribute('aria-checked')!=='true')));
+// count-up
+const io2=new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting)continue;io2.unobserve(e.target);const el=e.target,end=+el.dataset.n,d=+(el.dataset.d||0),t0=performance.now(),from=end>1000?end-30:0;const tk=n=>{const p=Math.min(1,(n-t0)/1400),v=from+(end-from)*(1-(1-p)**3);el.textContent=v.toFixed(d);if(p<1)requestAnimationFrame(tk);else el.textContent=end.toFixed(d)};requestAnimationFrame(tk)}},{threshold:.5});
+if(!R)$$('[data-n]').forEach(e=>io2.observe(e));
+// SafeWallet: price swings, crypto next to vUSD
+{const rg=$('#swr'),bs=$$('#swv button'),p=$('#swp'),va=$('#swa'),da=$('#swd'),L=['Calm','Choppy','Rough','Wild'],A=[.008,.035,.08,.15];let lv=1,vis=false,pts=Array(31).fill(0);
+ const draw=()=>{p.setAttribute('d',pts.map((y,i)=>(i?'L':'M')+i*10+' '+(50-y*140).toFixed(1)).join(''));const v=Math.round(1000*(1+pts[30])),d=v-1000;va.textContent='$'+v.toLocaleString('en-US');da.textContent=d?(d>0?'Up $':'Down $')+Math.abs(d)+' since you started':'Started at $1,000'};
+ const next=()=>{const a=A[lv];let n=pts[30]*.9+(Math.random()-.5)*a*1.8;pts.shift();pts.push(Math.max(-a*2.2,Math.min(a*2.2,n)))};
+ const set=v=>{const k=A[v]/A[lv];lv=v;pts=pts.map(y=>y*k);rg.value=v;rg.style.setProperty('--f',v/3*100+'%');rg.setAttribute('aria-valuetext',L[v]);bs.forEach((b,i)=>b.setAttribute('aria-pressed',i===v));draw()};
+ rg.addEventListener('input',()=>set(+rg.value));bs.forEach((b,i)=>b.addEventListener('click',()=>set(i)));
+ for(let i=0;i<31;i++)next();set(1);
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting},{threshold:.2}).observe($('.swg'));
+ if(!R)setInterval(()=>{if(vis){next();draw()}},380)}
+// reviews: one horizontal row, moved by swipe or arrows
+{const l=$('#rvl'),b=$$('.rvb button');
+ const upd=()=>{b[0].disabled=l.scrollLeft<4;b[1].disabled=l.scrollLeft>l.scrollWidth-l.clientWidth-4};
+ b.forEach(x=>x.addEventListener('click',()=>{const c=l.children[0].offsetWidth+10;l.scrollBy({left:+x.dataset.go*c*Math.max(1,Math.round(l.clientWidth/c)),behavior:R?'auto':'smooth'})}));
+ l.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()}
+// reveal
+const rv=$$('.rv');
+if(!R&&'IntersectionObserver' in window){const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}},{rootMargin:'0px 0px -8% 0px'});rv.forEach(e=>{const kk=[...e.parentElement.children].indexOf(e)%3;e.style.transitionDelay=kk*100+'ms';io.observe(e)})}else rv.forEach(e=>e.classList.add('on'));
+
+
+
+}
+
+// SafeWallet hero: a jagged price line calms into the flat vUSD line, always in the gap between the text and the buttons
+{const R=matchMedia('(prefers-reduced-motion: reduce)').matches,j=document.getElementById('pxj'),v=document.getElementById('pxv');if(j){const N=48,seed=[];for(let i=0;i<=N;i++)seed.push(Math.sin(i*1.7)*.6+Math.sin(i*.53+1)*.4+(Math.random()-.5)*.5);
+ const hero=j.closest('.hero'),hc=hero.querySelector('.hc'),fb=hero.querySelector('.hfab');let y0=700,amp=Array(N+1).fill(0);
+ // amp: small swing beside the text and buttons, larger towards the edges
+ const place=()=>{const W=hero.clientWidth,H=hero.clientHeight,a=hc.offsetTop+hc.offsetHeight,b=fb.offsetTop,near=Math.max(6,(b-a)/2-16)/1.6,far=Math.max(near,H*.075),half=Math.min(W,Math.max(hc.offsetWidth,360))/2+20;
+  y0=(a+b)/2*900/H;for(let i=0;i<=N;i++){const k=Math.max(0,Math.min(1,(Math.abs(i/N-.5)*W-half)/90));amp[i]=(near+(far-near)*k)*900/H}
+  v.setAttribute('d','M0 '+y0.toFixed(1)+'H1440')};
+ place();new ResizeObserver(place).observe(hero);document.fonts.ready.then(place);
+ let t0=performance.now();const draw=now=>{const c=((now-t0)/1000)%9;let a=c<1.2?1:c<5.2?1-(c-1.2)/4:c<7.6?0:(c-7.6)/1.4;a=a*a*(3-2*a);const sh=now/900;
+  j.setAttribute('d',seed.map((y,i)=>(i?'L':'M')+(i*1440/N).toFixed(0)+' '+(y0+Math.max(-1.6,Math.min(1.6,y+Math.sin(i*.9+sh)*.35))*amp[i]*a).toFixed(1)).join(''));j.style.opacity=(.15+.4*a).toFixed(2);v.style.opacity=(1-.55*a).toFixed(2);
+  if(!R)requestAnimationFrame(draw)};if(R){t0=performance.now()-6000;draw(performance.now())}else requestAnimationFrame(draw)}}
+</script>
