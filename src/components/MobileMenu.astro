@@ -1,0 +1,6 @@
+---
+import { nav } from '../data/nav.js';
+const { page } = Astro.props;
+const { rows, menu, get } = nav[page];
+---
+<div class="mpanel" id="mpanel"><div class="mp-rows">{rows.map((row) => <a class="mp-row" href={row.href}><span><b>{row.name}</b><small>{row.text}</small></span><i><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 12.5L12 4M5 4h7v7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></i></a>)}</div><div class="mp-links">{menu.map(([href, name]) => <a href={href}>{name}</a>)}</div><div class="mp-cta"><a class="pill k" href="signup.html">Get started</a><a class="pill g" href={get}>Get the app</a></div></div>

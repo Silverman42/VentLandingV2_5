@@ -1,0 +1,203 @@
+---
+import Page from '../layouts/Page.astro';
+import '../styles/signup.css';
+---
+<Page page="signup" title="Vent | Create an account or log in">
+<main id="top">
+<section class="ost" aria-label="Sign up">
+ <div class="ocd">
+  <p class="osr" aria-live="polite" id="olive"></p>
+
+  <div class="ovw" id="v-li" hidden>
+   <h2>Log into your Vent account</h2>
+   <p class="olead">Welcome back. Enter your email and we'll send you a one-time code. No password needed.</p>
+   <form id="olif" novalidate>
+    <div id="li1"><div class="og"><label class="ol" for="lem">Email address</label><div class="oin"><input id="lem" type="email" autocomplete="email" placeholder="you@email.com"></div></div>
+    <p class="omsg" id="li-m"></p>
+    <button class="obt b" type="submit" style="margin-top:8px">Send login code</button></div>
+    <div id="li2" hidden><p class="olead" style="margin-top:-12px">Enter the 6-digit code we sent to <b id="lemx">you@email.com</b>. <a href="#" class="olnk" id="lchg" style="color:var(--blue)">Change</a></p>
+    <div class="ocode" id="lotp" role="group" aria-label="Login code"><input inputmode="numeric" autocomplete="one-time-code" maxlength="1" aria-label="Digit 1"><input inputmode="numeric" autocomplete="off" maxlength="1" aria-label="Digit 2"><input inputmode="numeric" autocomplete="off" maxlength="1" aria-label="Digit 3"><input inputmode="numeric" autocomplete="off" maxlength="1" aria-label="Digit 4"><input inputmode="numeric" autocomplete="off" maxlength="1" aria-label="Digit 5"><input inputmode="numeric" autocomplete="off" maxlength="1" aria-label="Digit 6"></div>
+    <p class="ors">Didn't get it? <button type="button" id="lrs">Resend code</button></p>
+    <p class="omsg" id="li2-m" style="text-align:center"></p>
+    <button class="obt b" type="submit" id="lotpb" disabled>Log in</button></div>
+   </form>
+   <p class="oalt">Don't have an account? <a href="#" class="olnk" data-sw="su">Create one ›</a></p>
+   <div class="oor">or</div>
+   <div class="oss"><button class="obt s" type="button"><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C36.9 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>Log in with Google</button><button class="obt s" type="button"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9s-2-.9-3.4-.9c-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.5 1.3-.1 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.5.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.6-1-2.6-4.1zM13.9 4.9c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>Log in with Apple</button></div>
+  </div>
+
+  <div class="ovw" id="v-su">
+   <div class="ohd"><button class="obk" type="button" id="oback" hidden><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></svg>Back</button></div>
+
+   <form class="ostep on" data-s="0" novalidate>
+    <h2>Create an account</h2>
+    <p class="olead">Sign up in about 3 minutes with just your email. Keep your ID and bank details handy.</p>
+    <div class="og"><label class="ol" for="oem">Email address</label><div class="oin"><input id="oem" type="email" autocomplete="email" placeholder="you@email.com"></div><p class="omsg" id="oem-m"></p></div>
+    <div class="og" id="oreff" hidden><label class="ol" for="oref">Referral code <span style="color:var(--mute);font-weight:400">(optional)</span></label><div class="oin"><input id="oref" autocomplete="off" placeholder="e.g. VENT-AMAKA" style="text-transform:uppercase"></div></div>
+    <label class="ock" id="otosl"><input type="checkbox" id="otos"><span>I agree to Vent's <a href="https://ventassets.nyc3.cdn.digitaloceanspaces.com/vent/Vent-Africa-Terms-of-Use.pdf" target="_blank" rel="noopener">Terms and Conditions</a> and <a href="https://ventassets.nyc3.cdn.digitaloceanspaces.com/vent/Vent-Africa-Privacy-Policy.pdf" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>
+    <button class="obt b" type="submit">Send code</button>
+    <p class="oalt">Already have an account? <a href="#" class="olnk" data-sw="li">Log in ›</a></p>
+    <button class="oref" type="button" id="orefl"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="8" width="17" height="4" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M5 12v8h14v-8M12 8v12M12 8S10.5 3.5 8 4.5 9 8 12 8zm0 0s1.5-4.5 4-3.5S15 8 12 8z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>Got a referral code from a friend? Add it here</button>
+    <div class="oss"><button class="obt s" type="button" data-sso><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C36.9 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>Sign up with Google</button><button class="obt s" type="button" data-sso><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9s-2-.9-3.4-.9c-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.5 1.3-.1 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.5.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.6-1-2.6-4.1zM13.9 4.9c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>Sign up with Apple</button></div>
+   </form>
+
+   <form class="ostep" data-s="1" novalidate>
+    <h2>Check your inbox</h2>
+    <p class="olead">Enter the 6-digit code we sent to <b id="oemx">you@email.com</b>. <a href="#" class="olnk" data-go="0" style="color:var(--blue)">Change</a></p>
+    <div class="ocode" id="ootp" role="group" aria-label="Verification code"><input inputmode="numeric" autocomplete="one-time-code" maxlength="1" aria-label="Digit 1"><input inputmode="numeric" autocomplete="off" maxlength="1" aria-label="Digit 2"><input inputmode="numeric" autocomplete="off" maxlength="1" aria-label="Digit 3"><input inputmode="numeric" autocomplete="off" maxlength="1" aria-label="Digit 4"><input inputmode="numeric" autocomplete="off" maxlength="1" aria-label="Digit 5"><input inputmode="numeric" autocomplete="off" maxlength="1" aria-label="Digit 6"></div>
+    <p class="ors">Didn't get it? <button type="button" id="ors" disabled>Resend in 0:30</button></p>
+    <button class="obt b" type="submit" id="ootpb" disabled>Verify email</button>
+   </form>
+
+   <form class="ostep" data-s="2" novalidate>
+    <h2>Tell us about you</h2>
+    <p class="olead">Use your name exactly as it appears on your ID, so your payouts match your bank account.</p>
+    <p class="ol" id="ocl">Where do you want to get paid?</p>
+    <div class="ocy" role="group" aria-labelledby="ocl"><button type="button" data-c="NG" aria-pressed="true"><img src="/img/flags/ng.svg" alt=""><span><b>Nigeria</b><small>Paid in Naira</small></span></button><button type="button" data-c="GH" aria-pressed="false"><img src="/img/flags/gh.svg" alt=""><span><b>Ghana</b><small>Paid in Cedis</small></span></button></div>
+    <div class="orw"><div class="og"><label class="ol" for="ofn">First name</label><div class="oin"><input id="ofn" autocomplete="given-name" placeholder="Amaka"></div></div><div class="og"><label class="ol" for="oln">Last name</label><div class="oin"><input id="oln" autocomplete="family-name" placeholder="Okafor"></div></div></div>
+    <p class="ol">Date of birth</p>
+    <div class="orw og" style="grid-template-columns:1fr 1fr 1.4fr"><div class="oin"><input id="odd" inputmode="numeric" maxlength="2" placeholder="DD" aria-label="Day"></div><div class="oin"><input id="omm" inputmode="numeric" maxlength="2" placeholder="MM" aria-label="Month"></div><div class="oin"><input id="oyy" inputmode="numeric" maxlength="4" placeholder="YYYY" aria-label="Year"></div></div>
+    <p class="omsg" id="odob-m" style="margin:-8px 0 12px"></p>
+    <div class="og"><label class="ol" for="oph">Phone number</label><div class="oin"><span class="opre"><img id="ophf" src="/img/flags/ng.svg" alt=""><span id="ophc">+234</span></span><input id="oph" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="803 000 0000"></div><p class="ohint" style="font-weight:400">We'll use it to keep your account secure.</p></div>
+    <p class="omsg" id="oab-m"></p>
+    <button class="obt b" type="submit">Continue</button>
+   </form>
+
+   <form class="ostep" data-s="3" novalidate>
+    <h2>Verify your identity</h2>
+    <p class="olead">Vent follows strict KYC and AML rules. This keeps your account, and everyone else's, safe.</p>
+    <div id="oidng"><div class="osg" role="group" aria-label="ID type"><button type="button" data-id="BVN" aria-pressed="true">BVN</button><button type="button" data-id="NIN" aria-pressed="false">NIN</button></div></div>
+    <div class="og"><label class="ol" for="oidn" id="oidl">Bank Verification Number (BVN)</label><div class="oin"><input id="oidn" inputmode="numeric" autocomplete="off" placeholder="11 digits"></div><p class="ohint" style="font-weight:400" id="oidh">Dial *565*0# from your registered line if you don't know it.</p><p class="omsg" id="oid-m"></p></div>
+    <div class="osf" id="osf"><div class="ocam" aria-hidden="true"><div class="org" id="oring"></div><div class="osc"></div></div><div><b>Selfie check</b><p>Good light, no glasses or cap. It takes a few seconds.</p><button class="obt b" type="button" id="oselb">Start selfie check</button><span class="ook"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></svg> Face matched</span></div></div>
+    <p class="omsg" id="osel-m" style="margin:-10px 0 12px"></p>
+    <button class="obt b" type="submit">Continue</button>
+   </form>
+
+   <form class="ostep" data-s="4" novalidate>
+    <h2>Where should we pay you?</h2>
+    <p class="olead" id="obkl">Add the bank account you want Naira payouts sent to. It must be in your name.</p>
+    <div class="og ocb"><label class="ol" for="obq">Bank</label><div class="oin"><input id="obq" autocomplete="off" placeholder="Search for your bank" role="combobox" aria-expanded="false" aria-controls="obl"></div><div class="olst" id="obl" role="listbox" hidden></div></div>
+    <div class="og"><label class="ol" for="oan">Account number</label><div class="oin"><input id="oan" inputmode="numeric" autocomplete="off" placeholder="10 digits"></div></div>
+    <div class="ores" id="ores"><span class="osp"></span><span class="otk"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span id="ortx">Checking account name…</span></div>
+    <button class="obt b" type="submit" id="obkb" disabled>Add payout account</button>
+   </form>
+
+   <form class="ostep" data-s="5" novalidate>
+    <h2 id="opinh">Create a 4-digit PIN</h2>
+    <p class="olead" id="opinl">You'll use it to confirm every payout and withdrawal.</p>
+    <div class="ocode pn" id="opin" role="group" aria-label="PIN"><input inputmode="numeric" type="tel" autocomplete="off" maxlength="1" aria-label="PIN digit 1"><input inputmode="numeric" type="tel" autocomplete="off" maxlength="1" aria-label="PIN digit 2"><input inputmode="numeric" type="tel" autocomplete="off" maxlength="1" aria-label="PIN digit 3"><input inputmode="numeric" type="tel" autocomplete="off" maxlength="1" aria-label="PIN digit 4"></div>
+    <p class="omsg" id="opin-m" style="text-align:center;margin-bottom:12px"></p>
+    <label class="otg"><span><b>Two-step sign-in</b><small>Get a code by SMS when you log in on a new device.</small></span><input type="checkbox" class="osw" id="otfa" checked></label>
+    <button class="obt b" type="submit" id="opinb" disabled>Set PIN</button>
+   </form>
+
+   <div class="ostep owin" data-s="6">
+    <div class="oburst"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+    <h2>You're in, <span id="own">Amaka</span></h2>
+    <p class="olead">Your account is ready. Turn on EasyPay, send crypto from any wallet and get <span id="owc">Naira</span> in your bank account in seconds.</p>
+    <div class="onx">
+     <a href="#"><span class="oic" style="background:var(--blue)">₿</span><span><b>Sell your first crypto</b><small>Get your wallet address</small></span><span class="oar">→</span></a>
+     <a href="#"><span class="oic" style="background:var(--navy)">$</span><span><b>Open SafeWallet</b><small>Hold a steadier balance in vUSD</small></span><span class="oar">→</span></a>
+     <a href="index.html#get"><span class="oic" style="background:#705cff">↓</span><span><b>Get the Vent app</b><small>Same account on your phone</small></span><span class="oar">→</span></a>
+    </div>
+    <button class="obt w" type="button" id="oagain">Start again</button>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+</Page>
+
+<script>
+{
+const R=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const rv=$$('.rv');if(!R&&'IntersectionObserver' in window){const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}},{rootMargin:'0px 0px -8% 0px'});rv.forEach(e=>io.observe(e))}else rv.forEach(e=>e.classList.add('on'));
+// tabs: create account / log in
+const sw=v=>{$$('.otb button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===v));$('#v-su').hidden=v!=='su';$('#v-li').hidden=v!=='li'};
+$$('.otb button').forEach(b=>b.addEventListener('click',()=>sw(b.dataset.v)));$$('[data-sw]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();sw(a.dataset.sw)}));
+$$('[data-eye]').forEach(b=>b.addEventListener('click',()=>{const i=$('#'+b.dataset.eye),t=i.type==='password';i.type=t?'text':'password';b.setAttribute('aria-label',t?'Hide password':'Show password')}));
+const lotp=boxes($('#lotp'),v=>{$('#lotpb').disabled=v.length<6;$('#lotp').classList.toggle('good',v.length===6);if(v.length===6)setTimeout(()=>$('#olif').requestSubmit(),450)});
+$('#lchg').addEventListener('click',e=>{e.preventDefault();$('#li2').hidden=true;$('#li1').hidden=false;$('#lem').focus()});
+$('#lrs').addEventListener('click',()=>{$('#li2-m').style.color='var(--mute)';$('#li2-m').textContent='New code sent.'});
+$('#olif').addEventListener('submit',e=>{e.preventDefault();
+ if(!$('#li1').hidden){const v=$('#lem').value.trim();if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){$('#li-m').textContent='Enter a valid email address.';shake($('#lem').closest('.oin'));return}
+  $('#li-m').textContent='';$('#lemx').textContent=v;$('#li1').hidden=true;$('#li2').hidden=false;setTimeout(()=>lotp.ins[0].focus(),100);return}
+ if(lotp.val().length===6){$('#li2-m').style.color='#0c6b46';$('#li2-m').textContent='Code accepted. This is a prototype, so log in stops here.'}});
+// sign-up flow
+const steps=$$('#v-su .ostep'),bars=$$('#oprg i'),live=$('#olive');
+const NM=['Create account','Verify email','About you','Verify identity','Payout account','Secure account'];
+const st={c:'NG',em:'',fn:'',ln:'',idt:'BVN',bank:'',ac:'',sel:false};let cur=0;
+const BANKS={NG:[['Access Bank','#e57a16'],['GTBank','#dd4f05'],['First Bank','#0b2e59'],['Zenith Bank','#e30613'],['UBA','#d42e12'],['Kuda','#40196d'],['OPay','#1dcf9f'],['Moniepoint','#0357ee'],['PalmPay','#6c36ff'],['Wema Bank','#88116e'],['Stanbic IBTC','#0033a1'],['Fidelity Bank','#212a6b'],['Union Bank','#00aeef'],['Sterling Bank','#db3832'],['FCMB','#5c2d91'],['Ecobank Nigeria','#0e5f8a']],
+ GH:[['GCB Bank','#d6a100'],['Ecobank Ghana','#0e5f8a'],['Absa Ghana','#dc0032'],['Stanbic Bank Ghana','#0033a1'],['Fidelity Bank Ghana','#212a6b'],['CalBank','#7b1a2c'],['Zenith Bank Ghana','#e30613'],['Access Bank Ghana','#e57a16'],['Republic Bank Ghana','#1f3c88'],['Consolidated Bank Ghana','#00843d']]};
+const shake=el=>{el.classList.remove('oshk');void el.offsetWidth;el.classList.add('oshk')};
+function go(n,rev){steps[cur].classList.remove('on','rev');cur=n;const s=steps[n];s.classList.toggle('rev',!!rev);s.classList.add('on');
+ bars.forEach((b,i)=>b.classList.toggle('on',i<=Math.min(n,5)&&(n<6?i<=n:true)));
+ $('#oback').hidden=(n===0||n===6);$('.ohd').style.display=(n===0||n===6)?'none':'';live.textContent=n<6?`Step ${n+1} of 6: ${NM[n]}`:'All done';
+ const top=$('.ocd').getBoundingClientRect().top+scrollY-90;if(scrollY>top)scrollTo({top,behavior:R?'auto':'smooth'});
+ const f=s.querySelector('input:not([type=checkbox])');if(f&&matchMedia('(pointer:fine)').matches)setTimeout(()=>f.focus({preventScroll:true}),250);
+ if(n===1)startRs();if(n===6){$('#own').textContent=st.fn||'friend';$('#owc').textContent=st.c==='NG'?'Naira':'Cedis'}}
+function bad(el,m,txt){$(m).textContent=txt||'';const i=el.closest('.oin');i.classList.toggle('bad',!!txt);if(txt)shake(i);return !txt}
+$('#oback').addEventListener('click',()=>go(Math.max(0,cur-1),true));
+$$('[data-go]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();go(+a.dataset.go,true)}));
+$$('.ocy button').forEach(b=>b.addEventListener('click',()=>{$$('.ocy button').forEach(x=>x.setAttribute('aria-pressed',x===b));st.c=b.dataset.c;setC()}));
+function setIdT(t){st.idt=t;$$('[data-id]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.id===t));$('#oidn').inputMode='numeric';$('#oidn').placeholder='11 digits';$('#oidl').textContent=t==='BVN'?'Bank Verification Number (BVN)':'National Identification Number (NIN)';$('#oidh').textContent=t==='BVN'?"Dial *565*0# from your registered line if you don't know it.":'The 11-digit number on your NIN slip or the NIMC app.'}
+function setC(){const ng=st.c==='NG';$('#ophf').src=`img/flags/${st.c.toLowerCase()}.svg`;$('#ophc').textContent=ng?'+234':'+233';$('#oph').placeholder=ng?'803 000 0000':'24 000 0000';
+ $('#oidng').hidden=!ng;if(!ng){$('#oidl').textContent='Ghana Card number';$('#oidn').placeholder='GHA-000000000-0';$('#oidn').inputMode='text';$('#oidh').textContent='The personal ID number on the front of your Ghana Card.'}else setIdT(st.idt);
+ $('#obkl').textContent=`Add the bank account you want ${ng?'Naira':'Cedis'} payouts sent to. It must be in your name.`;$('#oan').placeholder=ng?'10 digits':'Your account number';st.bank='';st.ac='';$('#obq').value='';$('#oan').value='';$('#ores').className='ores';$('#obkb').disabled=true}
+$$('[data-id]').forEach(b=>b.addEventListener('click',()=>{setIdT(b.dataset.id);$('#oidn').value=''}));
+$('#oem').addEventListener('input',e=>st.em=e.target.value.trim());
+$('#orefl').addEventListener('click',()=>{$('#oreff').hidden=false;$('#orefl').hidden=true;$('#oref').focus()});
+$$('[data-sso]').forEach(b=>b.addEventListener('click',()=>{if(!st.em)st.em='you@gmail.com';$('#oem').value=st.em;$('#otos').checked=true;go(2)}));
+steps[0].addEventListener('submit',e=>{e.preventDefault();
+ const a=bad($('#oem'),'#oem-m',/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(st.em)?'':'Enter a valid email address.');
+ const t=$('#otos').checked;$('#otosl').classList.toggle('bad',!t);if(!t)shake($('#otosl'));
+ if(a&&t){$('#oemx').textContent=st.em;go(1)}});
+$('#otos').addEventListener('change',e=>{if(e.target.checked)$('#otosl').classList.remove('bad')});
+function boxes(w,cb){const ins=$$('input',w),val=()=>ins.map(i=>i.value).join('');
+ ins.forEach((i,k)=>{i.addEventListener('input',()=>{i.value=i.value.replace(/\D/g,'').slice(-1);i.classList.toggle('fill',!!i.value);if(i.value&&ins[k+1])ins[k+1].focus();cb(val())});
+  i.addEventListener('keydown',e=>{if(e.key==='Backspace'&&!i.value&&ins[k-1]){ins[k-1].focus();ins[k-1].value='';ins[k-1].classList.remove('fill');cb(val())}});
+  i.addEventListener('paste',e=>{const d=(e.clipboardData.getData('text')||'').replace(/\D/g,'');if(!d)return;e.preventDefault();ins.forEach((x,j)=>{x.value=d[j]||'';x.classList.toggle('fill',!!x.value)});cb(val())})});
+ return {ins,val,clear(){ins.forEach(i=>{i.value='';i.classList.remove('fill')});ins[0].focus()}}}
+let tm;function startRs(){let t=30;const b=$('#ors');b.disabled=true;clearInterval(tm);const d=()=>b.textContent=t>0?`Resend in 0:${String(t).padStart(2,'0')}`:'Resend code';d();tm=setInterval(()=>{t--;d();if(t<=0){clearInterval(tm);b.disabled=false}},1000)}
+$('#ors').addEventListener('click',startRs);
+const otp=boxes($('#ootp'),v=>{$('#ootpb').disabled=v.length<6;$('#ootp').classList.toggle('good',v.length===6);if(v.length===6)setTimeout(()=>steps[1].requestSubmit(),450)});
+steps[1].addEventListener('submit',e=>{e.preventDefault();if(otp.val().length===6)go(2)});
+['ofn','oln'].forEach(k=>$('#'+k).addEventListener('input',e=>st[k.slice(1)]=e.target.value.trim()));
+[['odd','omm'],['omm','oyy']].forEach(([a,b])=>$('#'+a).addEventListener('input',e=>{e.target.value=e.target.value.replace(/\D/g,'');if(e.target.value.length===2)$('#'+b).focus()}));
+$('#oyy').addEventListener('input',e=>e.target.value=e.target.value.replace(/\D/g,''));$('#oph').addEventListener('input',e=>e.target.value=e.target.value.replace(/[^\d ]/g,''));
+steps[2].addEventListener('submit',e=>{e.preventDefault();
+ const n=bad($('#ofn'),'#oab-m',st.fn&&st.ln?'':'Enter your first and last name.');
+ const d=+$('#odd').value,m=+$('#omm').value,y=+$('#oyy').value,dt=new Date(y,m-1,d),age=(Date.now()-dt)/31557600000,ok=d>0&&m>0&&m<13&&y>1900&&dt.getDate()===d&&dt.getMonth()===m-1;
+ const a=bad($('#odd'),'#odob-m',!ok?'Enter a real date.':age<18?'You need to be 18 or older to use Vent.':'');
+ const dg=$('#oph').value.replace(/\D/g,'');const p=n&&bad($('#oph'),'#oab-m',dg.length>=9&&dg.length<=11?'':'Enter a valid phone number.');
+ if(n&&a&&p)go(3)});
+$('#oidn').addEventListener('input',e=>{if(st.c==='NG')e.target.value=e.target.value.replace(/\D/g,'').slice(0,11);else{const n=e.target.value.toUpperCase().replace(/^GHA/,'').replace(/\D/g,'').slice(0,10);e.target.value=n?'GHA-'+n.slice(0,9)+(n.length>9?'-'+n.slice(9):''):''}});
+$('#oselb').addEventListener('click',()=>{const s=$('#osf');if(s.classList.contains('run'))return;s.classList.add('run');$('#osel-m').textContent='';let p=0;const t=setInterval(()=>{p+=4;$('#oring').style.setProperty('--p',p+'%');if(p>=100){clearInterval(t);s.classList.remove('run');s.classList.add('done');st.sel=true;live.textContent='Face matched'}},90)});
+steps[3].addEventListener('submit',e=>{e.preventDefault();const v=$('#oidn').value,ok=st.c==='NG'?/^\d{11}$/.test(v):/^GHA-\d{9}-\d$/.test(v);
+ const a=bad($('#oidn'),'#oid-m',ok?'':st.c==='NG'?`Your ${st.idt} is 11 digits.`:'Use the format GHA-000000000-0.');$('#osel-m').textContent=st.sel?'':'Complete the selfie check to continue.';if(a&&st.sel)go(4)});
+const bq=$('#obq'),bl=$('#obl');let hi=-1;
+function lst(){const q=bq.value.trim().toLowerCase(),r=BANKS[st.c].filter(b=>b[0].toLowerCase().includes(q));hi=-1;
+ bl.innerHTML=r.length?r.map(([n,c])=>`<button type="button" role="option" data-b="${n}"><span class="obi" style="background:${c}">${n.replace(/[^A-Z]/g,'').slice(0,2)||n[0]}</span>${n}</button>`).join(''):'<p>No bank found. Check the spelling.</p>';bl.hidden=false;bq.setAttribute('aria-expanded','true')}
+bq.addEventListener('focus',lst);bq.addEventListener('input',()=>{st.bank='';lst();res()});
+bq.addEventListener('keydown',e=>{const o=$$('button',bl);if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!o.length)return;hi=(hi+(e.key==='ArrowDown'?1:-1)+o.length)%o.length;o.forEach((b,i)=>b.classList.toggle('hi',i===hi))}if(e.key==='Enter'&&o[hi]){e.preventDefault();o[hi].click()}if(e.key==='Escape')bl.hidden=true});
+bl.addEventListener('mousedown',e=>e.preventDefault());
+bl.addEventListener('click',e=>{const b=e.target.closest('[data-b]');if(!b)return;st.bank=b.dataset.b;bq.value=st.bank;bl.hidden=true;bq.setAttribute('aria-expanded','false');$('#oan').focus();res()});
+document.addEventListener('click',e=>{if(!e.target.closest('.ocb'))bl.hidden=true});
+let rt;$('#oan').addEventListener('input',e=>{e.target.value=e.target.value.replace(/\D/g,'').slice(0,st.c==='NG'?10:16);res()});
+function res(){clearTimeout(rt);const v=$('#oan').value,ok=st.c==='NG'?v.length===10:v.length>=10,r=$('#ores');$('#obkb').disabled=true;st.ac='';
+ if(!st.bank||!ok){r.className='ores';return}r.className='ores wait';$('#ortx').textContent='Checking account name…';
+ rt=setTimeout(()=>{st.ac=v;r.className='ores ok';const nm=(st.fn+' '+st.ln).trim().toUpperCase()||'YOUR NAME';$('#ortx').innerHTML='';const b=document.createElement('b');b.textContent=nm;$('#ortx').append(b,'Name matches your ID');$('#obkb').disabled=false},1300)}
+steps[4].addEventListener('submit',e=>{e.preventDefault();if(st.ac)go(5)});
+let first='';const pin=boxes($('#opin'),v=>{$('#opinb').disabled=v.length<4;$('#opin-m').textContent='';if(v.length===4)setTimeout(()=>steps[5].requestSubmit(),250)});
+const pinReset=()=>{first='';$('#opinh').textContent='Create a 4-digit PIN';$('#opinl').textContent="You'll use it to confirm every payout and withdrawal.";$('#opinb').textContent='Set PIN'};
+steps[5].addEventListener('submit',e=>{e.preventDefault();const v=pin.val();if(v.length<4)return;
+ if(!first){if(/^(\d)\1{3}$/.test(v)||'0123456789'.includes(v)||'9876543210'.includes(v)){$('#opin-m').textContent='Pick a PIN that is harder to guess.';pin.clear();return}
+  first=v;$('#opinh').textContent='Confirm your PIN';$('#opinl').textContent='Enter the same 4 digits again.';$('#opinb').textContent='Confirm PIN';pin.clear();return}
+ if(v!==first){pinReset();$('#opin-m').textContent="Those PINs don't match. Try again.";shake($('#opin'));pin.clear();return}
+ go(6)});
+$('#oagain').addEventListener('click',()=>location.reload());
+setC();go(0);
+if(/login/.test(location.hash))sw('li');addEventListener('hashchange',()=>sw(/login/.test(location.hash)?'li':'su'));
+}
+</script>

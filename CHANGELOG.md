@@ -2,6 +2,14 @@
 
 Newest first. For page descriptions and hosting notes, see `README.txt`.
 
+## 31 December 2026
+
+### Changed
+- **The site is now an Astro project.** Visitors see the same pages at the same
+  addresses. The header, mobile menu and footer are now one file each, and the
+  five sell pages share one template. See `README.txt` for how to run it.
+- Netlify now builds the site (`netlify.toml`).
+
 ## 30 December 2026
 
 ### Changed

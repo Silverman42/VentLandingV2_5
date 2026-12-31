@@ -1,0 +1,20 @@
+---
+import { nav } from '../data/nav.js';
+const { page } = Astro.props;
+const { badge, account, label = 'Main', links, get, backArrow } = nav[page];
+// The switch does nothing on the side you are already on
+const personalHref = page === 'index' ? undefined : 'index.html';
+const businessHref = page === 'business' ? undefined : 'business.html';
+---
+<header class="nav" id="nav">
+  <div class="navl"><a class="logo" href={page === 'index' ? '#top' : 'index.html'} aria-label="Vent home"><svg class="vl" viewBox="0 0 1471 350" aria-hidden="true"><use href="#vlogo"/></svg></a>{badge ? <span class="esb">{badge}</span> : <div class="seg" role="group" aria-label="Account type"><button type="button" aria-pressed={String(account === 'personal')} data-seg="p" data-href={personalHref}>Personal</button><button type="button" aria-pressed={String(account === 'business')} data-seg="b" data-href={businessHref}>Business</button></div>}</div>
+  <div class="tray">
+    <nav class="lk" aria-label={label}>{links.map(([href, name]) => <a href={href}>{name}</a>)}</nav>
+    <a class="an" href={badge ? 'index.html' : 'esim.html'}><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="6" fill="none" stroke="currentColor"/><path d={backArrow ? 'M9 7H5M6.5 5.2L4.7 7l1.8 1.8' : 'M5 7h4M7.5 5.2L9.3 7 7.5 8.8'} fill="none" stroke="currentColor"/></svg>{badge ? 'Back to Vent home' : 'Buy travel eSIMs with vUSD'}</a>
+  </div>
+  <div class="navr"><a class="pill k" href={get}>Get the app</a><button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mpanel"><i></i></button></div>
+</header>
+
+<script>
+  import '../scripts/header.js';
+</script>

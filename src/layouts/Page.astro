@@ -1,0 +1,33 @@
+---
+// The frame around every page: head, header, mobile menu, footer
+import '../styles/global.css';
+import Logo from '../components/Logo.astro';
+import Header from '../components/Header.astro';
+import MobileMenu from '../components/MobileMenu.astro';
+import Footer from '../components/Footer.astro';
+const { page, title, noindex = false } = Astro.props;
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+{noindex && <meta name="robots" content="noindex">}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700;800&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<Logo />
+<Header page={page} />
+<MobileMenu page={page} />
+
+<slot />
+
+<Footer page={page} />
+<script>
+  import '../scripts/download.js';
+</script>
+</body>
+</html>
