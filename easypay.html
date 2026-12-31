@@ -338,10 +338,9 @@ footer{padding:20px 0 50px;font-size:14px}
 .nav{grid-template-columns:1fr auto;align-items:center}
 .logo{margin-top:0}
 .burger{display:grid}
-.mpanel{display:block;position:fixed;inset:0;z-index:55;background:var(--bg);padding:100px 24px 40px;opacity:0;visibility:hidden;transition:opacity .25s,visibility 0s .25s}
+.mpanel{display:flex;flex-direction:column;position:fixed;inset:0;z-index:55;background:var(--bg);padding:92px 24px 0;opacity:0;visibility:hidden;transition:opacity .25s,visibility 0s .25s}
 .mpanel.open{opacity:1;visibility:visible;transition:opacity .25s}
-.mpanel a:not(.pill){display:block;font-size:32px;font-weight:300;letter-spacing:-.03em;padding:6px 0}
-.mpanel .pill{margin-top:24px}
+.mp-links a{display:block;font-size:32px;font-weight:300;letter-spacing:-.03em;padding:6px 0}
 .fr,.sec,.faq .wrap{grid-template-columns:1fr}
 .fr:nth-child(even) .ph{order:0}
 .sec .l{position:static}
@@ -721,9 +720,20 @@ span.num,.st strong,#pfn,.pfamt,.no{font-weight:500}
 @media(max-width:980px){.crsim .g{grid-template-columns:1fr}}
 @media(max-width:600px){.kamt input{font-size:20px}}
 .mpanel .pill.k{background:#00aafe;color:#fff}
-.mpanel a.mseg{display:inline-flex!important;align-items:center;gap:10px;height:46px;padding:0 18px 0 22px!important;margin:0 0 26px;border-radius:999px;background:var(--navy,#001328);color:#fff;font-size:15px!important;font-weight:600!important;letter-spacing:0!important;text-decoration:none;transition:gap .2s}
-.mpanel a.mseg:hover{gap:14px}
-.mpanel a.mseg svg{flex:none}
+/* mobile menu: arrow rows, page links, buttons at the bottom */
+.mpanel{overflow-y:auto;overscroll-behavior:contain}
+.mp-rows{margin-bottom:26px}
+.mp-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 0;border-bottom:1px solid #e4e4e0;color:var(--ink)}
+.mp-row b{display:block;font-size:23px;font-weight:600;letter-spacing:-.02em;line-height:1.25}
+.mp-row small{display:block;margin-top:3px;font-size:15px;line-height:1.4;color:#555}
+.mp-row i{flex:none;width:36px;height:36px;border-radius:50%;background:#00aafe;color:#fff;display:grid;place-items:center}
+.mp-row svg{transition:transform .2s}
+.mp-row:hover svg{transform:translate(1.5px,-1.5px)}
+.mp-row:focus-visible,.mp-links a:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:4px}
+.mp-cta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto;padding:20px 0 max(28px,env(safe-area-inset-bottom));position:sticky;bottom:0;background:var(--bg)}
+.mp-cta .pill{display:flex;align-items:center;justify-content:center;height:52px;padding:0 12px;font-size:16px}
+.mp-cta .pill.g{background:#ebebe8;color:var(--ink)}
+@media(max-height:620px){.mpanel{padding-top:78px}.mp-rows{margin-bottom:12px}.mp-row{padding:10px 0}.mp-links a{font-size:25px;line-height:1.3;padding:5px 0}.mp-cta{padding-top:12px;padding-bottom:16px}}
 @media(min-width:981px){.crs3{grid-template-columns:1fr 1fr!important}}
 .navl:has(.esb){gap:12px}
 .esb{transition:background .3s,color .3s}
@@ -836,7 +846,7 @@ span.num,.st strong,#pfn,.pfamt,.no{font-weight:500}
   </div>
   <div class="navr"><a class="pill k" href="#get">Get the app</a><button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mpanel"><i></i></button></div>
 </header>
-<div class="mpanel" id="mpanel"><a class="mseg" href="business.html">Vent Business<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="#how">How it works</a><a href="#try">Try it</a><a href="#faq">FAQ</a><a href="index.html">Vent home</a><a class="pill k" href="#get">Get the app</a></div>
+<div class="mpanel" id="mpanel"><div class="mp-rows"><a class="mp-row" href="business.html"><span><b>Vent for Businesses</b><small>Accept crypto, receive local currency</small></span><i><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 12.5L12 4M5 4h7v7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></i></a><a class="mp-row" href="esim.html"><span><b>Travel eSIM</b><small>Digital SIM plans for any destination</small></span><i><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 12.5L12 4M5 4h7v7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></i></a></div><div class="mp-links"><a href="#how">How it works</a><a href="#try">Try it</a><a href="#faq">FAQ</a><a href="index.html">Vent home</a></div><div class="mp-cta"><a class="pill k" href="signup.html">Get started</a><a class="pill g" href="#get">Get the app</a></div></div>
 
 <main id="top">
 <section class="hero pxh" aria-label="EasyPay">
